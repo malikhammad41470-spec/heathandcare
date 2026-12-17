@@ -1,0 +1,536 @@
+/* Health and Care - Clinical Excellence & Wellness, Kot Sultan, Layyah
+   100% Offline Custom Styling & ApexUI Refinements */
+
+:root {
+  --primary-teal: #0D9488;
+  --primary-teal-dark: #0F766E;
+  --accent-emerald: #10B981;
+  --accent-sky: #0284C7;
+  --hc-font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Plus Jakarta Sans', 'Inter', Helvetica, Arial, sans-serif;
+  --hc-font-urdu: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--hc-font-sans);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}
+
+/* Glowing Ambient Mesh Gradients */
+.mesh-gradient-hero {
+  background: radial-gradient(circle at 15% 20%, rgba(13, 148, 136, 0.12) 0%, transparent 40%),
+              radial-gradient(circle at 85% 30%, rgba(16, 185, 129, 0.10) 0%, transparent 45%),
+              radial-gradient(circle at 50% 80%, rgba(2, 132, 199, 0.08) 0%, transparent 50%),
+              #f8fafc;
+}
+
+.mesh-gradient-card {
+  background: radial-gradient(circle at top left, rgba(204, 251, 241, 0.4), transparent 60%),
+              radial-gradient(circle at bottom right, rgba(224, 242, 254, 0.3), transparent 60%),
+              #ffffff;
+}
+
+.mesh-gradient-dark {
+  background: radial-gradient(circle at 20% 20%, rgba(13, 148, 136, 0.25) 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.18) 0%, transparent 50%),
+              #0f172a;
+}
+
+/* Glassmorphism Styles */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.glass-nav-scrolled {
+  box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+  background: rgba(255, 255, 255, 0.97);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.7);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 35px -12px rgba(13, 148, 136, 0.12), 0 0 0 1px rgba(13, 148, 136, 0.2);
+}
+
+/* Elevation Shadows */
+.apex-shadow {
+  box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.06), 0 4px 6px -2px rgba(15, 23, 42, 0.02);
+}
+
+.apex-shadow-lg {
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.12), 0 10px 20px -8px rgba(13, 148, 136, 0.08);
+}
+
+.apex-shadow-glow {
+  box-shadow: 0 0 40px -5px rgba(13, 148, 136, 0.25);
+}
+
+/* Animations */
+@keyframes pulseSlow {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.85; }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(8px); }
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 3s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: floatSlow 5s infinite ease-in-out;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 6s infinite ease-in-out;
+}
+
+/* Subtle Grid Background Pattern */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(226, 232, 240, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 232, 240, 0.4) 1px, transparent 1px);
+}
+
+/* Button Shimmer Effect */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.2) 35%,
+    transparent 50%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.75s ease-in-out;
+}
+.btn-shimmer:hover::after {
+  transform: translateX(100%);
+}
+
+/* Badge Glow */
+.badge-pulse {
+  position: relative;
+}
+.badge-pulse::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 6px;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #10B981;
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  animation: ringPulse 2s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+@keyframes ringPulse {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+  70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.badge-pulse-red::before {
+  background-color: #ef4444;
+  box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  animation: ringPulseRed 1.8s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+@keyframes ringPulseRed {
+  0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+  70% { box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+/* ==================== BILINGUAL URDU NASTALEEQ & RTL SUPPORT ==================== */
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/NotoNastaliqUrdu-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/NotoNastaliqUrdu-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D1, U+02D4-02D6, U+02D8-02DC, U+02DE-02DF, U+02EC-02ED, U+02EE, U+0374-0375, U+037E, U+0387, U+1E00-1EFF, U+2020-2026, U+2030-2046, U+20AC, U+2116, U+2122, U+25CC, U+2600-26FF;
+}
+
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/NotoNastaliqUrdu-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/NotoNaskhArabic-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+/* ============================================================================
+   CENTRALIZED URDU NASTALEEQ TYPOGRAPHY & RTL ARCHITECTURE
+   Single source of truth for html[lang="ur"] / [dir="rtl"] across all pages
+   ============================================================================ */
+
+html:lang(ur),
+html[dir="rtl"],
+body.lang-ur {
+  --hc-font-sans: var(--hc-font-urdu);
+  font-family: var(--hc-font-urdu);
+  letter-spacing: 0;
+  word-spacing: 0.06em;
+  text-align: right;
+}
+
+html:lang(ur) body,
+html:lang(ur) input,
+html:lang(ur) textarea,
+html:lang(ur) select,
+html:lang(ur) button,
+html:lang(ur) table,
+html:lang(ur) th,
+html:lang(ur) td,
+html:lang(ur) footer {
+  font-family: var(--hc-font-urdu);
+  letter-spacing: 0;
+}
+
+html:lang(ur) input::placeholder,
+html:lang(ur) textarea::placeholder {
+  font-family: var(--hc-font-urdu);
+  line-height: 1.95;
+  opacity: 0.72;
+}
+
+/* Prevent faux-bold distortion of Nastaleeq curves (clean editorial weight) */
+html:lang(ur) .font-bold {
+  font-weight: 600;
+}
+html:lang(ur) .font-extrabold,
+html:lang(ur) .font-black,
+html:lang(ur) h1,
+html:lang(ur) h2,
+html:lang(ur) h3,
+html:lang(ur) h4 {
+  font-weight: 700;
+}
+
+/* Nastaleeq optical scale & line-height headroom (overrides Tailwind smaller px sizes cleanly via higher specificity) */
+html:lang(ur) .text-\[10px\] {
+  font-size: 0.8125rem;
+  line-height: 1.95;
+}
+html:lang(ur) .text-\[11px\] {
+  font-size: 0.84375rem;
+  line-height: 2.0;
+}
+html:lang(ur) .text-xs {
+  font-size: 0.875rem;
+  line-height: 2.05;
+}
+html:lang(ur) .text-sm {
+  font-size: 0.96875rem;
+  line-height: 2.05;
+}
+html:lang(ur) .text-base {
+  font-size: 1.0625rem;
+  line-height: 2.05;
+}
+html:lang(ur) .text-lg {
+  font-size: 1.1875rem;
+  line-height: 2.0;
+}
+html:lang(ur) .text-xl {
+  font-size: 1.3125rem;
+  line-height: 1.95;
+}
+
+html:lang(ur) .leading-none,
+html:lang(ur) .leading-tight,
+html:lang(ur) .leading-snug,
+html:lang(ur) .leading-normal {
+  line-height: 1.95;
+}
+
+html:lang(ur) p,
+html:lang(ur) li,
+html:lang(ur) label,
+html:lang(ur) th,
+html:lang(ur) td,
+html:lang(ur) footer {
+  line-height: 2.05;
+}
+
+html:lang(ur) h1,
+html:lang(ur) h2,
+html:lang(ur) h3,
+html:lang(ur) h4,
+html:lang(ur) h5 {
+  line-height: 1.95;
+  padding-top: 0.12em;
+  padding-bottom: 0.14em;
+}
+
+html:lang(ur) .bg-clip-text {
+  display: inline-block;
+  padding-top: 0.25em;
+  padding-bottom: 0.4em;
+  line-height: 1.95;
+}
+
+html:lang(ur) input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html:lang(ur) textarea,
+html:lang(ur) select {
+  font-size: 0.9375rem;
+  line-height: 1.95;
+  min-height: 2.75rem;
+}
+
+html:lang(ur) button,
+html:lang(ur) a.rounded-xl,
+html:lang(ur) a.rounded-full {
+  line-height: 1.85;
+}
+
+/* Isolate LTR tokens (phones, dates, emails, token IDs) cleanly inside RTL text */
+html:lang(ur) [dir="ltr"] {
+  unicode-bidi: isolate;
+}
+
+/* Urdu Centered Hero Structure vs English Grid */
+html:lang(ur) #hero-english-structure,
+body.lang-ur #hero-english-structure {
+  display: none;
+}
+html:lang(ur) #hero-urdu-structure,
+body.lang-ur #hero-urdu-structure {
+  display: block;
+}
+
+.kotsultan-search-pill {
+  box-shadow: 0 18px 45px -12px rgba(15, 23, 42, 0.10), 0 6px 16px -6px rgba(13, 148, 136, 0.10);
+}
+
+.kotsultan-cat-chip {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  box-shadow: 0 6px 18px -6px rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.kotsultan-cat-chip:hover {
+  border-color: #0d9488;
+  color: #0f766e;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(13, 148, 136, 0.18);
+}
+
+/* Sticky Navbar sizing in Urdu mode: balanced single line across 1280px+ */
+html:lang(ur) header {
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
+}
+html:lang(ur) header a,
+html:lang(ur) header button,
+html:lang(ur) header span {
+  line-height: 1.7;
+}
+html:lang(ur) header p {
+  line-height: 1.55;
+}
+html:lang(ur) header nav {
+  gap: 0.9rem;
+}
+html:lang(ur) header nav a {
+  font-size: 0.875rem;
+}
+html:lang(ur) #main-navbar #nav-auth-group button,
+html:lang(ur) #main-navbar .open-appointment-modal-btn,
+html:lang(ur) #main-navbar #lang-toggle-btn {
+  padding-inline: 0.7rem;
+  font-size: 0.8125rem;
+}
+
+/* Complete RTL Logical Alignment & Control Mirroring */
+[dir="rtl"] svg.lucide-arrow-right,
+[dir="rtl"] svg.lucide-chevron-right,
+[dir="rtl"] svg.lucide-arrow-left,
+[dir="rtl"] svg.lucide-chevron-left,
+[dir="rtl"] [data-lucide="arrow-right"],
+[dir="rtl"] [data-lucide="chevron-right"] {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] form {
+  text-align: right;
+}
+
+[dir="rtl"] .text-center {
+  text-align: center !important;
+}
+
+[dir="rtl"] .text-left,
+[dir="rtl"] .lg\:text-left,
+[dir="rtl"] .sm\:text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right,
+[dir="rtl"] .sm\:text-right {
+  text-align: left;
+}
+
+[dir="rtl"] table th,
+[dir="rtl"] table td {
+  text-align: right;
+}
+
+[dir="rtl"] table th.text-right,
+[dir="rtl"] table td.text-right {
+  text-align: left;
+}
+
+[dir="rtl"] select {
+  padding-inline-start: 0.875rem;
+  padding-inline-end: 2rem;
+}
+
+[dir="rtl"] select + svg,
+[dir="rtl"] select + i {
+  right: auto;
+  left: 0.75rem;
+}
+
+[dir="rtl"] input[type="password"] ~ button {
+  right: auto;
+  left: 0.75rem;
+}
+
+[dir="rtl"] input[type="password"] {
+  padding-inline-end: 0.875rem;
+  padding-inline-start: 2.5rem;
+}
+
+[dir="rtl"] .ml-auto {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .-space-x-2\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .badge-pulse::before {
+  left: auto;
+  right: 6px;
+}
+
+[dir="rtl"] #lang-dropdown-menu {
+  right: auto;
+  left: 0;
+}
+
+[dir="rtl"] #mobile-menu-drawer {
+  right: auto;
+  left: 0;
+}
+
+[dir="rtl"] #mobile-menu-drawer.translate-x-full {
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] #close-appointment-modal,
+[dir="rtl"] #close-portal-modal,
+[dir="rtl"] #close-emergency-modal {
+  right: auto;
+  left: 1.25rem;
+}
+
+[dir="rtl"] #toast-container {
+  right: auto;
+  left: 1.25rem;
+}
+
+[dir="rtl"] #back-to-top-btn {
+  right: auto;
+  left: 1.5rem;
+}
+
+/* Dedicated Nastaleeq utility class for Urdu labels even on English view */
+.font-nastaleeq {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+  line-height: 2.05;
+}
+
+/* Language Dropdown Animations */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+#lang-dropdown-menu:not(.hidden),
+#mobile-lang-dropdown-menu:not(.hidden) {
+  animation: fadeInScale 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -1,0 +1,2335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Health and Care — Next-Gen Clinical Excellence & Compassionate Care, Kot Sultan, Layyah</title>
+  <meta name="description" content="Health and Care Hospital & Specialist Medical Complex in Kot Sultan, District Layyah. Experienced Pakistani doctors, 24/7 emergency care, and modern diagnostics." />
+
+  <!-- Local Standalone Tailwind CSS Engine (100% Offline) -->
+  <script src="js/tailwind.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['var(--hc-font-sans)'],
+          },
+          colors: {
+            teal: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              200: '#99f6e4',
+              300: '#5eead4',
+              400: '#2dd4bf',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+              950: '#042f2e',
+            },
+            emerald: {
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+            },
+            medical: {
+              dark: '#0f172a',
+              card: '#ffffff',
+              border: 'rgba(226, 232, 240, 0.7)',
+            }
+          },
+          boxShadow: {
+            'apex': '0 10px 30px -10px rgba(15, 23, 42, 0.06), 0 4px 6px -2px rgba(15, 23, 42, 0.02)',
+            'apex-lg': '0 25px 50px -12px rgba(15, 23, 42, 0.12), 0 10px 20px -8px rgba(13, 148, 136, 0.08)',
+            'glow-teal': '0 0 35px -5px rgba(13, 148, 136, 0.3)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Local Offline Lucide Icons -->
+  <script src="js/lucide.min.js"></script>
+
+  <!-- Local Offline Confetti Celebration Engine -->
+  <script src="js/confetti.min.js"></script>
+
+  <!-- Local Offline CSS Stylesheet -->
+  <link rel="stylesheet" href="css/custom.css?v=20261215" />
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-500 selection:text-white">
+
+  <!-- ==================== TOP EMERGENCY & NOTIFICATION STRIP ==================== -->
+  <div class="bg-slate-900 text-slate-200 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <!-- Live Status Ticker -->
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-400 font-semibold border border-emerald-800/50">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span data-i18n="top_ticker_status">Kot Sultan Emergency & Trauma Bay: Open 24/7</span>
+        </span>
+        <span class="hidden md:inline-block text-slate-400">|</span>
+        <span class="hidden md:inline-flex items-center gap-1 text-slate-300">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-teal-400"></i>
+          <span data-i18n="top_ticker_address">Main Indus Highway, Kot Sultan, Layyah</span>
+        </span>
+      </div>
+
+      <!-- Quick Actions / Emergency Contact -->
+      <div class="flex items-center gap-4">
+        <button class="open-emergency-btn flex items-center gap-1.5 text-red-400 hover:text-red-300 font-bold transition">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 animate-bounce"></i>
+          <span data-i18n="top_ticker_emergency">Emergency Hotline: (0606) 820122</span>
+        </button>
+        <span class="text-slate-700">|</span>
+        <button class="open-portal-btn text-slate-300 hover:text-white flex items-center gap-1 font-medium transition">
+          <i data-lucide="user" class="w-3.5 h-3.5"></i>
+          <span data-i18n="top_ticker_portal">Patient Portal</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY GLASSMORPHIC NAVBAR ==================== -->
+  <header id="main-navbar" class="sticky top-0 z-40 transition-all duration-300 glass-nav py-4 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      
+      <!-- Logo Lockup -->
+      <a href="#" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-700 via-teal-600 to-emerald-500 flex items-center justify-center text-white shadow-md shadow-teal-700/20 group-hover:scale-105 transition-transform shrink-0">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M2 12h20" />
+            <circle cx="12" cy="12" r="9" stroke-width="1.6" opacity="0.4" />
+          </svg>
+        </div>
+        <div class="whitespace-nowrap">
+          <div class="flex items-center gap-1.5">
+            <span class="text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-teal-700 transition-colors" data-i18n="brand_name">Health and Care</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-teal-100/70 text-teal-800 rounded" data-i18n="brand_hospital">Hospital</span>
+          </div>
+          <p class="text-[10px] font-semibold text-slate-500 tracking-wider uppercase" data-i18n="brand_sub">Kot Sultan, District Layyah</p>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-3 xl:gap-3.5 text-xs font-semibold text-slate-600 whitespace-nowrap">
+        <a href="#" class="hover:text-teal-700 transition text-teal-700 border-b-2 border-amber-500 pb-0.5" data-i18n="nav_home">Home</a>
+        <a href="#services" class="hover:text-teal-700 transition" data-i18n="nav_services">Services</a>
+        <a href="#doctors" class="hover:text-teal-700 transition" data-i18n="nav_doctors">Doctors</a>
+        <a href="#triage" class="hover:text-teal-700 transition flex items-center gap-1">
+          <span data-i18n="nav_triage">Symptom Triage</span>
+          <span class="px-1.5 py-0.2 bg-emerald-100 text-emerald-800 text-[10px] font-bold rounded">AI</span>
+        </a>
+        <a href="#why-us" class="hover:text-teal-700 transition hidden 2xl:inline-block" data-i18n="nav_why_us">Why Choose Us</a>
+        <a href="#health-tools" class="hover:text-teal-700 transition hidden 2xl:inline-block" data-i18n="nav_health_tools">Health Tools</a>
+        <a href="#testimonials" class="hover:text-teal-700 transition hidden 2xl:inline-block" data-i18n="nav_testimonials">Patient Stories</a>
+        <a href="#insights" class="hover:text-teal-700 transition hidden 2xl:inline-block" data-i18n="nav_insights">Health Tips</a>
+        <a href="#contact" class="hover:text-teal-700 transition" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- Desktop & Mobile Action Buttons -->
+      <div class="flex items-center gap-2 sm:gap-2.5 whitespace-nowrap">
+        
+        <!-- Language Selector Dropdown Button -->
+        <div class="relative" id="lang-dropdown-container">
+          <button 
+            id="lang-toggle-btn" 
+            type="button" 
+            class="flex items-center gap-1.5 px-2.5 py-2 text-xs font-bold text-slate-700 bg-white hover:bg-slate-50 border border-slate-200/90 rounded-xl shadow-sm hover:shadow transition-all focus:outline-none"
+            aria-haspopup="true"
+            aria-expanded="false"
+            title="Switch Language / زبان تبدیل کریں"
+          >
+            <i data-lucide="globe" class="w-4 h-4 text-teal-600"></i>
+            <span id="lang-btn-text">Language</span>
+            <i data-lucide="chevron-down" id="lang-chevron" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200"></i>
+          </button>
+
+          <!-- Dropdown Menu: English & Urdu -->
+          <div 
+            id="lang-dropdown-menu" 
+            class="hidden absolute right-0 mt-2 w-52 bg-white rounded-2xl shadow-xl border border-slate-200/90 p-1.5 z-50 transition-all ring-1 ring-slate-900/5"
+          >
+            <button 
+              type="button" 
+              onclick="setLanguage('en', true)" 
+              class="lang-select-opt w-full flex items-center justify-between px-3.5 py-2.5 text-xs font-bold rounded-xl text-slate-700 hover:bg-teal-50 hover:text-teal-900 transition text-left"
+              data-lang="en"
+            >
+              <span class="flex items-center gap-2.5">
+                <span class="text-base">🇬🇧</span>
+                <span>English</span>
+              </span>
+              <i data-lucide="check" class="w-4 h-4 text-teal-600 lang-check-en"></i>
+            </button>
+            <button 
+              type="button" 
+              onclick="setLanguage('ur', true)" 
+              class="lang-select-opt w-full flex items-center justify-between px-3.5 py-2 text-xs font-bold rounded-xl text-slate-700 hover:bg-teal-50 hover:text-teal-900 transition text-left"
+              data-lang="ur"
+            >
+              <span class="flex items-center gap-2.5">
+                <span class="text-base">🇵🇰</span>
+                <span class="font-nastaleeq font-bold text-sm">اردو (نستعلیق)</span>
+              </span>
+              <i data-lucide="check" class="w-4 h-4 text-teal-600 hidden lang-check-ur"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Patient Auth Segmented Group (Sign In / Create Account) -->
+        <div id="nav-auth-group" class="hidden sm:inline-flex items-center p-1 bg-slate-100/90 border border-slate-200/80 rounded-xl shadow-sm">
+          <button
+            type="button"
+            onclick="openPortalModal('login')"
+            class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:text-teal-800 hover:bg-white transition flex items-center gap-1.5"
+          >
+            <i data-lucide="log-in" class="w-3.5 h-3.5 text-teal-600"></i>
+            <span data-i18n="btn_signin">Sign In</span>
+          </button>
+          <button
+            type="button"
+            onclick="openPortalModal('register')"
+            class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-teal-800 hover:bg-teal-50 border border-teal-200/70 shadow-sm transition flex items-center gap-1.5"
+          >
+            <i data-lucide="user-plus" class="w-3.5 h-3.5 text-emerald-600"></i>
+            <span data-i18n="btn_register">Create Account</span>
+          </button>
+        </div>
+
+        <!-- Emergency Triage Pill -->
+        <button class="open-emergency-btn hidden 2xl:flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-red-700 bg-red-50 hover:bg-red-100 rounded-full border border-red-200 transition">
+          <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+          <span data-i18n="btn_emergency">Emergency Care</span>
+        </button>
+
+        <!-- Primary CTA: Book Token -->
+        <button 
+          onclick="openAppointmentModal()"
+          class="btn-shimmer hidden md:flex relative px-4 py-2.5 rounded-xl bg-gradient-to-r from-teal-600 via-teal-700 to-teal-800 text-white text-xs font-bold shadow-md shadow-teal-700/25 hover:shadow-lg hover:shadow-teal-700/35 active:scale-95 transition-all items-center gap-1.5"
+        >
+          <i data-lucide="calendar" class="w-4 h-4"></i>
+          <span data-i18n="btn_book_appointment">Book Appointment</span>
+        </button>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 transition focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE MENU SLIDE-OVER DRAWER ==================== -->
+  <div id="mobile-menu-drawer" class="fixed inset-0 z-50 transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden">
+    <div class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm" id="close-mobile-menu-btn"></div>
+    <div class="relative ml-auto max-w-xs w-full h-full bg-white shadow-2xl p-6 flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-slate-100">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-lg bg-teal-600 flex items-center justify-center text-white font-bold">
+              +
+            </div>
+            <div>
+              <span class="font-extrabold text-slate-900 text-base leading-tight block" data-i18n="brand_name">Health and Care</span>
+              <span class="text-[10px] text-slate-500 block" data-i18n="brand_sub">Kot Sultan, Layyah</span>
+            </div>
+          </div>
+          <button class="p-1 rounded-lg text-slate-400 hover:text-slate-700" onclick="document.getElementById('mobile-menu-drawer').classList.add('translate-x-full')">
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Language Selector -->
+        <div class="my-4">
+          <button 
+            id="mobile-lang-toggle-btn" 
+            type="button" 
+            class="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl text-xs font-bold text-slate-700 transition"
+          >
+            <span class="flex items-center gap-2">
+              <i data-lucide="globe" class="w-4 h-4 text-teal-600"></i>
+              <span id="mobile-lang-btn-text">Language</span>
+            </span>
+            <div class="flex items-center gap-1.5 text-teal-700">
+              <span id="mobile-lang-badge" class="font-bold">English</span>
+              <i data-lucide="chevron-down" id="mobile-lang-chevron" class="w-3.5 h-3.5"></i>
+            </div>
+          </button>
+          <div id="mobile-lang-dropdown-menu" class="hidden mt-1.5 p-1 bg-white border border-slate-200 rounded-xl shadow-lg space-y-1">
+            <button 
+              type="button" 
+              onclick="setLanguage('en', true)" 
+              class="w-full flex items-center justify-between px-3 py-2 text-xs font-bold rounded-lg text-slate-700 hover:bg-teal-50 transition"
+            >
+              <span class="flex items-center gap-2">
+                <span>🇬🇧</span>
+                <span>English</span>
+              </span>
+              <span class="lang-check-en text-teal-600 font-bold">✓</span>
+            </button>
+            <button 
+              type="button" 
+              onclick="setLanguage('ur', true)" 
+              class="w-full flex items-center justify-between px-3 py-2 text-xs font-bold rounded-lg text-slate-700 hover:bg-teal-50 transition"
+            >
+              <span class="flex items-center gap-2">
+                <span>🇵🇰</span>
+                <span class="font-nastaleeq font-bold text-sm">اردو (نستعلیق)</span>
+              </span>
+              <span class="lang-check-ur text-teal-600 font-bold hidden">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <nav class="flex flex-col gap-3.5 text-sm font-semibold text-slate-700">
+          <a href="#services" class="mobile-nav-link hover:text-teal-700 py-1" data-i18n="mobile_services">Hospital Services</a>
+          <a href="#doctors" class="mobile-nav-link hover:text-teal-700 py-1" data-i18n="mobile_doctors">Pakistani Specialists</a>
+          <a href="#triage" class="mobile-nav-link hover:text-teal-700 py-1" data-i18n="mobile_triage">Symptom Checker</a>
+          <a href="#why-us" class="mobile-nav-link hover:text-teal-700 py-1" data-i18n="mobile_why_us">Why Choose Us</a>
+          <a href="#health-tools" class="mobile-nav-link hover:text-teal-700 py-1" data-i18n="mobile_health_tools">BMI & Health Assessor</a>
+          <a href="#testimonials" class="mobile-nav-link hover:text-teal-700 py-1" data-i18n="mobile_testimonials">Patient Testimonials</a>
+          <a href="#insights" class="mobile-nav-link hover:text-teal-700 py-1" data-i18n="mobile_insights">Health Tips Blog</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t border-slate-100 space-y-3">
+        <button 
+          onclick="openAppointmentModal(); document.getElementById('mobile-menu-drawer').classList.add('translate-x-full')"
+          class="w-full py-3 bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center justify-center gap-2"
+        >
+          <i data-lucide="calendar" class="w-4 h-4"></i>
+          <span data-i18n="mobile_book_token">Book Appointment Token</span>
+        </button>
+
+        <button 
+          class="open-emergency-btn w-full py-3 bg-red-50 text-red-700 hover:bg-red-100 font-bold text-xs rounded-xl border border-red-200 transition flex items-center justify-center gap-2"
+        >
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          <span data-i18n="mobile_emergency_btn">Emergency: (0606) 820122</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2">
+          <button 
+            type="button"
+            onclick="openPortalModal('login'); document.getElementById('mobile-menu-drawer').classList.add('translate-x-full')"
+            class="py-2.5 bg-slate-100 text-slate-800 hover:bg-slate-200 font-bold text-xs rounded-xl transition flex items-center justify-center gap-1.5"
+          >
+            <i data-lucide="log-in" class="w-4 h-4 text-teal-700"></i>
+            <span data-i18n="btn_signin">Sign In</span>
+          </button>
+          <button 
+            type="button"
+            onclick="openPortalModal('register'); document.getElementById('mobile-menu-drawer').classList.add('translate-x-full')"
+            class="py-2.5 bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100 font-bold text-xs rounded-xl transition flex items-center justify-center gap-1.5"
+          >
+            <i data-lucide="user-plus" class="w-4 h-4 text-emerald-600"></i>
+            <span data-i18n="btn_register">Create Account</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative pt-12 pb-24 lg:pt-20 lg:pb-36 mesh-gradient-hero overflow-hidden bg-grid-pattern">
+    
+    <!-- Ambient Blur Circles -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-teal-400/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-10 right-10 w-80 h-80 bg-emerald-400/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 left-10 w-80 h-80 bg-sky-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Authentic kotsultan.com-inspired Urdu Nastaleeq Centered Hero Structure (active in Urdu RTL mode) -->
+      <div id="hero-urdu-structure" class="hidden max-w-4xl mx-auto text-center space-y-5 pt-4 pb-8">
+        <h1 class="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-slate-900 leading-[2.05] tracking-normal">
+          کوٹ سلطان میں بہترین طبی علاج تلاش کریں
+        </h1>
+        <p class="text-xl sm:text-2xl font-semibold text-emerald-700 leading-[1.95]">
+          ہیلتھ اینڈ کیئر، دلوں میں بستا ایک معتمد شفا خانہ
+        </p>
+        <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-[2.1]">
+          کوٹ سلطان میں ماہر پاکستانی ڈاکٹرز، 24 گھنٹے ایمرجنسی، کمپیوٹرائزڈ لیبارٹری، الٹراساؤنڈ اور او پی ڈی ٹوکن آسانی سے تلاش کریں۔
+        </p>
+
+        <!-- Clean Pill Search Bar matching kotsultan.com structure -->
+        <form id="urdu-hero-search-form" class="mt-7 max-w-3xl mx-auto bg-white rounded-full p-1.5 sm:p-2 border border-slate-200/90 kotsultan-search-pill flex items-center gap-2">
+          <div class="flex items-center flex-1 px-3 sm:px-4 gap-2.5">
+            <i data-lucide="search" class="w-5 h-5 text-emerald-600 shrink-0"></i>
+            <input
+              type="text"
+              dir="auto"
+              id="urdu-hero-search-input"
+              placeholder="نام، شعبہ، ڈاکٹر، بیماری یا علامات کے ذریعے تلاش کریں..."
+              class="w-full bg-transparent text-xs sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none py-2 text-right"
+            />
+          </div>
+          <button
+            type="submit"
+            class="shrink-0 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full bg-gradient-to-l from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-semibold text-xs sm:text-sm shadow-md transition flex items-center gap-2"
+          >
+            <i data-lucide="search" class="w-4 h-4"></i>
+            <span>ڈاکٹرز میں تلاش کریں</span>
+          </button>
+        </form>
+
+        <!-- Popular Medical Categories Strip -->
+        <div class="pt-3 flex flex-wrap items-center justify-center gap-2 text-xs">
+          <span class="text-slate-500 font-semibold ms-1">مقبول شعبہ جات:</span>
+          <button type="button" onclick="urduHeroSelectCategory('all')" class="kotsultan-cat-chip px-3.5 py-1.5 rounded-xl font-semibold text-slate-700">تمام ڈاکٹرز</button>
+          <button type="button" onclick="urduHeroSelectCategory('cardiology')" class="kotsultan-cat-chip px-3.5 py-1.5 rounded-xl font-semibold text-slate-700">امراضِ قلب</button>
+          <button type="button" onclick="urduHeroSelectCategory('neurology')" class="kotsultan-cat-chip px-3.5 py-1.5 rounded-xl font-semibold text-slate-700">نیورو سرجری</button>
+          <button type="button" onclick="urduHeroSelectCategory('pediatrics')" class="kotsultan-cat-chip px-3.5 py-1.5 rounded-xl font-semibold text-slate-700">امراضِ اطفال</button>
+          <button type="button" onclick="urduHeroSelectCategory('orthopedics')" class="kotsultan-cat-chip px-3.5 py-1.5 rounded-xl font-semibold text-slate-700">ہڈی و جوڑ</button>
+          <button type="button" onclick="urduHeroSelectCategory('dermatology')" class="kotsultan-cat-chip px-3.5 py-1.5 rounded-xl font-semibold text-slate-700">امراضِ جلد</button>
+          <button type="button" onclick="urduHeroSelectCategory('general')" class="kotsultan-cat-chip px-3.5 py-1.5 rounded-xl font-semibold text-slate-700">جنرل میڈیسن</button>
+        </div>
+
+        <!-- Bottom Action Strip matching reference amber CTA + reassuring note -->
+        <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3 text-xs">
+          <button
+            type="button"
+            onclick="openAppointmentModal()"
+            class="px-6 py-2.5 rounded-full bg-amber-500 hover:bg-amber-600 text-white font-semibold shadow-md shadow-amber-500/20 transition inline-flex items-center gap-2"
+          >
+            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            <span>اپنا او پی ڈی ٹوکن بک کریں</span>
+          </button>
+          <span class="text-slate-500">مفت آن لائن بکنگ — فیس ہسپتال استقبالیہ پر ادا کریں۔</span>
+        </div>
+      </div>
+
+      <div id="hero-english-structure" class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Hero Text Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          
+          <!-- Trust Badge Pill -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-teal-200/80 shadow-sm backdrop-blur-md">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span class="text-xs font-bold text-teal-900" data-i18n="hero_badge">Premier Healthcare Facility in Kot Sultan, Layyah</span>
+            <span class="text-teal-400">|</span>
+            <span class="text-xs font-semibold text-slate-600 flex items-center gap-1">
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>
+              <span data-i18n="hero_rating">4.95 Rating</span>
+            </span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.15]">
+            <span data-i18n="hero_title_1">Compassionate Care Meets</span> 
+            <span class="bg-gradient-to-r from-teal-600 via-teal-700 to-emerald-600 bg-clip-text text-transparent block mt-1" data-i18n="hero_title_2">
+              Health and Care.
+            </span>
+          </h1>
+
+          <!-- Supportive Subtext -->
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal" data-i18n="hero_desc">
+            Bringing Pakistan's top-tier board-certified specialists to Kot Sultan, District Layyah. Experience 24/7 emergency response, modern diagnostic lab, ultrasound, digital X-ray, and compassionate clinical treatments under one roof.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <button 
+              onclick="openAppointmentModal()"
+              class="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-teal-600 to-teal-800 hover:from-teal-700 hover:to-teal-900 text-white font-bold text-sm shadow-xl shadow-teal-700/25 hover:shadow-teal-700/40 active:scale-95 transition-all flex items-center justify-center gap-2.5"
+            >
+              <i data-lucide="calendar" class="w-4 h-4"></i>
+              <span data-i18n="hero_btn_reserve">Book Appointment Token</span>
+            </button>
+
+            <a 
+              href="#triage"
+              class="w-full sm:w-auto px-7 py-4 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-300/80 font-bold text-sm shadow-sm hover:shadow transition-all flex items-center justify-center gap-2.5"
+            >
+              <i data-lucide="stethoscope" class="w-4 h-4 text-teal-600"></i>
+              <span data-i18n="hero_btn_ai_triage">Interactive Symptom Checker</span>
+            </a>
+          </div>
+
+          <!-- Trust Proof Badge Strip -->
+          <div class="pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-center lg:justify-start gap-6 sm:gap-10">
+            <!-- Patient Avatars Stack -->
+            <div class="flex items-center gap-3">
+              <div class="flex -space-x-2.5 overflow-hidden">
+                <img class="inline-block h-9 w-9 rounded-full ring-2 ring-white object-cover" src="images/patient-1.jpg" alt="Patient" onerror="this.style.display='none'" />
+                <img class="inline-block h-9 w-9 rounded-full ring-2 ring-white object-cover" src="images/patient-2.jpg" alt="Patient" onerror="this.style.display='none'" />
+                <img class="inline-block h-9 w-9 rounded-full ring-2 ring-white object-cover" src="images/patient-3.jpg" alt="Patient" onerror="this.style.display='none'" />
+                <div class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-teal-100 ring-2 ring-white text-[11px] font-bold text-teal-800">
+                  +15k
+                </div>
+              </div>
+              <div class="text-left">
+                <p class="text-xs font-bold text-slate-900 leading-tight" data-i18n="hero_treated_num">15,000+ Treated</p>
+                <p class="text-[11px] text-slate-500 font-medium" data-i18n="hero_treated_sub">Patients Across Layyah & Kot Sultan</p>
+              </div>
+            </div>
+
+            <!-- Certified Doctors Count -->
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs font-bold text-slate-900 leading-tight" data-i18n="hero_pmdc_title">PMDC & FCPS Verified</p>
+                <p class="text-[11px] text-slate-500 font-medium" data-i18n="hero_pmdc_sub">Pakistani Medical Specialists</p>
+              </div>
+            </div>
+
+            <!-- Diagnostic Precision -->
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-sky-100 text-sky-700 flex items-center justify-center">
+                <i data-lucide="check-check" class="w-5 h-5"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs font-bold text-slate-900 leading-tight" data-i18n="hero_phc_title">PHC Licensed</p>
+                <p class="text-[11px] text-slate-500 font-medium" data-i18n="hero_phc_sub">Punjab Healthcare Commission</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hero Visual Composition & Floating Cards -->
+        <div class="lg:col-span-5 relative">
+          
+          <!-- Main Hero Image Frame -->
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100">
+              <img 
+                src="images/hero-doctor.jpg" 
+                alt="Health and Care Pakistani Medical Specialist" 
+                class="w-full h-[450px] sm:h-[500px] object-cover object-top"
+                onerror="this.src='images/dr-tariq.jpg'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
+
+              <!-- In-image Doctor Tag -->
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-teal-500/90 text-white backdrop-blur-sm">
+                      <span data-i18n="hero_doc_fellow">KEMU & CPSP Fellow</span>
+                    </span>
+                    <h3 class="text-base font-bold mt-1 text-white" data-i18n="hero_doc_name">Prof. Dr. Muhammad Tariq</h3>
+                    <p class="text-xs text-slate-300" data-i18n="hero_doc_role">Head of Cardiology, Health and Care, Kot Sultan</p>
+                  </div>
+                  <button 
+                    onclick="openDoctorBioModal('dr-muhammad-tariq')"
+                    class="p-2.5 bg-white/20 hover:bg-white/30 backdrop-blur-md rounded-xl transition text-white"
+                    title="View Doctor Profile"
+                  >
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Quick-Card 1: Available Now Live Badge -->
+            <div class="absolute -top-6 -left-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-slate-200/80 animate-float hidden sm:flex items-center gap-3 max-w-xs">
+              <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center relative">
+                <i data-lucide="activity" class="w-5 h-5"></i>
+                <span class="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white animate-pulse"></span>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-slate-900" data-i18n="hero_float1_title">Kot Sultan OPD Open</p>
+                <p class="text-[11px] text-slate-500" data-i18n="hero_float1_sub">OPD Tokens: Available Today</p>
+              </div>
+            </div>
+
+            <!-- Floating Quick-Card 2: Cardiac Recovery Rate -->
+            <div class="absolute -bottom-6 -right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-slate-200/80 animate-float-reverse hidden sm:flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center">
+                <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-slate-900" data-i18n="hero_float2_title">Emergency & ICU Bay</p>
+                <p class="text-sm font-extrabold text-teal-700" data-i18n="hero_float2_sub">24/7 Ready in Kot Sultan</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== QUICK BOOKING / APPOINTMENT FINDER WIDGET ==================== -->
+  <section class="relative -mt-14 z-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="glass-card rounded-3xl p-6 sm:p-8 bg-white/95 backdrop-blur-xl border border-teal-100 shadow-2xl shadow-slate-900/10">
+        
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between pb-6 mb-6 border-b border-slate-100 gap-4">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 bg-teal-50 text-teal-800 text-xs font-bold rounded-lg border border-teal-200/70">
+                <span data-i18n="qb_badge">Health and Care OPD Booking</span>
+              </span>
+              <span class="text-xs text-slate-400" data-i18n="qb_loc">• Kot Sultan, Layyah</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">
+              <span data-i18n="qb_heading">Find & Reserve Your Doctor's Token</span>
+            </h2>
+          </div>
+
+          <!-- Visit Mode Toggle -->
+          <div class="inline-flex p-1 bg-slate-100 rounded-xl text-xs font-bold">
+            <label class="cursor-pointer">
+              <input type="radio" name="qb-type" value="clinic" checked class="peer sr-only" />
+              <span class="block px-3.5 py-1.5 rounded-lg text-slate-600 peer-checked:bg-white peer-checked:text-teal-800 peer-checked:shadow-sm transition">
+                <span data-i18n="qb_mode_clinic">Hospital OPD (Kot Sultan)</span>
+              </span>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="qb-type" value="telehealth" class="peer sr-only" />
+              <span class="block px-3.5 py-1.5 rounded-lg text-slate-600 peer-checked:bg-white peer-checked:text-teal-800 peer-checked:shadow-sm transition">
+                <span data-i18n="qb_mode_tele">Online Video Consultation</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Form Grid -->
+        <form id="quick-booking-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+          
+          <!-- Department Selector -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">
+              <span data-i18n="qb_dept_label">1. Department</span>
+            </label>
+            <div class="relative">
+              <select 
+                id="qb-department" 
+                class="w-full pl-3.5 pr-8 py-3 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition cursor-pointer appearance-none"
+              >
+                <option value="all">All Specialties (Kot Sultan)</option>
+                <option value="cardiology">Cardiology & Heart Care</option>
+                <option value="neurology">Neurosurgery & Spine</option>
+                <option value="pediatrics">Pediatrics (Child Specialist)</option>
+                <option value="orthopedics">Orthopedics & Bone Fractures</option>
+                <option value="dermatology">Dermatology (Skin & Laser)</option>
+                <option value="general">Internal Medicine & Diabetes</option>
+              </select>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 absolute right-3 top-3.5 pointer-events-none"></i>
+            </div>
+          </div>
+
+          <!-- Doctor Selector (Dynamically populated) -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">
+              <span data-i18n="qb_doctor_label">2. Specialist / Doctor</span>
+            </label>
+            <div class="relative">
+              <select 
+                id="qb-doctor" 
+                class="w-full pl-3.5 pr-8 py-3 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition cursor-pointer appearance-none"
+              >
+                <option value="">Any Available Specialist</option>
+                <option value="dr-muhammad-tariq">Prof. Dr. Muhammad Tariq (Cardiology)</option>
+                <option value="dr-asif-ali">Dr. Asif Ali (Neurosurgery)</option>
+                <option value="dr-ayesha-siddiqa">Dr. Ayesha Siddiqa (Pediatrics)</option>
+                <option value="dr-yasmin-rashid">Prof. Dr. Yasmin Rashid (Orthopedics & Surgery)</option>
+                <option value="dr-sania-nishtar">Dr. Sania Nishtar (Preventive Health & Cardiology)</option>
+                <option value="dr-faisal-sultan">Dr. Faisal Sultan (General Medicine & Diabetes)</option>
+              </select>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 absolute right-3 top-3.5 pointer-events-none"></i>
+            </div>
+          </div>
+
+          <!-- Preferred Date -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">
+              <span data-i18n="qb_date_label">3. Preferred Date</span>
+            </label>
+            <div class="relative">
+              <input 
+                type="date" 
+                id="qb-date" 
+                class="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition cursor-pointer"
+              />
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div>
+            <button 
+              type="button" 
+              id="qb-submit-btn" 
+              class="w-full py-3 px-5 bg-gradient-to-r from-teal-600 to-teal-800 hover:from-teal-700 hover:to-teal-900 text-white font-bold text-xs rounded-xl shadow-lg shadow-teal-700/20 active:scale-95 transition flex items-center justify-center gap-2"
+            >
+              <i data-lucide="search" class="w-4 h-4"></i>
+              <span data-i18n="qb_submit_btn">Check Availability</span>
+            </button>
+          </div>
+
+        </form>
+
+        <!-- Guarantee Pill Strip -->
+        <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between text-[11px] text-slate-500 gap-2">
+          <span class="flex items-center gap-1.5 text-teal-700 font-semibold">
+            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+            <span data-i18n="qb_trust_1">Instant OPD token generation with SMS confirmation</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-600"></i>
+            <span data-i18n="qb_trust_2">Punjab Healthcare Commission Licensed</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <i data-lucide="credit-card" class="w-3.5 h-3.5 text-sky-600"></i>
+            <span data-i18n="qb_trust_3">Sehat Sahulat Card / Cashless Assistance</span>
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CORE SERVICES GRID (ApexUI Hover Cards) ==================== -->
+  <section id="services" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200/80">
+        <span data-i18n="services_badge">Healthcare in Kot Sultan, Layyah</span>
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 tracking-tight">
+        <span data-i18n="services_title">Comprehensive Medical & Surgical Services</span>
+      </h2>
+      <p class="text-slate-600 text-base mt-3 leading-relaxed">
+        <span data-i18n="services_desc">Equipped with modern ultrasound, computerized digital lab, 24/7 pharmacy, and state-of-the-art operating theaters on Indus Highway, Kot Sultan.</span>
+      </p>
+    </div>
+
+    <!-- 6-Card Services Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Service 1: Telehealth -->
+      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between group hover:border-teal-500/50 transition-all duration-300">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-teal-600 group-hover:text-white transition-all shadow-sm">
+            <i data-lucide="video" class="w-7 h-7"></i>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-700" data-i18n="srv1_tag">Digital Clinic</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2 group-hover:text-teal-700 transition-colors">
+            <span data-i18n="srv1_title">Online Telehealth Consults</span>
+          </h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            <span data-i18n="srv1_desc">Consult experienced doctors directly from your home in Kot Sultan, Karor, or Fatehpur via video call. Instant digital prescriptions sent to your phone.</span>
+          </p>
+          <ul class="space-y-2 text-xs text-slate-600 mb-6">
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv1_li1">Saves long travel to Multan or Lahore</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv1_li2">Direct e-Prescription sent via WhatsApp</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv1_li3">Follow-up reviews included</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'general', type: 'telehealth' })"
+          class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-teal-600 hover:text-white text-slate-700 font-bold text-xs transition border border-slate-200 flex items-center justify-center gap-1.5 group/btn"
+        >
+          <span data-i18n="srv1_btn">Consult Doctor Online</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform"></i>
+        </button>
+      </div>
+
+      <!-- Service 2: Preventive Diagnostics -->
+      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between group hover:border-teal-500/50 transition-all duration-300">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-emerald-600 group-hover:text-white transition-all shadow-sm">
+            <i data-lucide="microscope" class="w-7 h-7"></i>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700" data-i18n="srv2_tag">Certified Diagnostic Lab</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2 group-hover:text-teal-700 transition-colors">
+            <span data-i18n="srv2_title">Computerized Lab & Ultrasound</span>
+          </h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            <span data-i18n="srv2_desc">Fully automated hematology and chemistry analyzers, high-resolution Color Doppler Ultrasound, Digital X-Ray, and reliable same-day test reports.</span>
+          </p>
+          <ul class="space-y-2 text-xs text-slate-600 mb-6">
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv2_li1">Automated blood, liver & kidney panels</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv2_li2">High-definition Color Doppler Ultrasound</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv2_li3">ISO-certified quality standards</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'general' })"
+          class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-teal-600 hover:text-white text-slate-700 font-bold text-xs transition border border-slate-200 flex items-center justify-center gap-1.5 group/btn"
+        >
+          <span data-i18n="srv2_btn">Book Lab Test</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform"></i>
+        </button>
+      </div>
+
+      <!-- Service 3: Cardiology -->
+      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between group hover:border-teal-500/50 transition-all duration-300">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-rose-600 group-hover:text-white transition-all shadow-sm">
+            <i data-lucide="heart" class="w-7 h-7"></i>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-600" data-i18n="srv3_tag">Heart Health Center</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2 group-hover:text-teal-700 transition-colors">
+            <span data-i18n="srv3_title">Cardiology & Emergency ECG</span>
+          </h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            <span data-i18n="srv3_desc">Under the supervision of Prof. Dr. Muhammad Tariq. Comprehensive 12-lead ECG, 2D Echocardiography, hypertension management, and heart attack triage.</span>
+          </p>
+          <ul class="space-y-2 text-xs text-slate-600 mb-6">
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv3_li1">Immediate cardiac trauma stabilization</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv3_li2">Cardiac ultrasound & color flow imaging</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv3_li3">Heart attack early prevention protocols</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'cardiology' })"
+          class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-teal-600 hover:text-white text-slate-700 font-bold text-xs transition border border-slate-200 flex items-center justify-center gap-1.5 group/btn"
+        >
+          <span data-i18n="srv3_btn">Book Heart Specialist</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform"></i>
+        </button>
+      </div>
+
+      <!-- Service 4: Neurology & Spine -->
+      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between group hover:border-teal-500/50 transition-all duration-300">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-indigo-50 text-indigo-700 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-indigo-600 group-hover:text-white transition-all shadow-sm">
+            <i data-lucide="activity" class="w-7 h-7"></i>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-700" data-i18n="srv4_tag">Brain & Spine Center</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2 group-hover:text-teal-700 transition-colors">
+            <span data-i18n="srv4_title">Neurosurgery & Spine Care</span>
+          </h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            <span data-i18n="srv4_desc">Under Dr. Asif Ali. Modern clinical solutions for sciatica, spinal disc slips, persistent migraines, head injuries, and neurological stroke care.</span>
+          </p>
+          <ul class="space-y-2 text-xs text-slate-600 mb-6">
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv4_li1">Endoscopic disc treatment guidance</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv4_li2">Stroke & paralysis rehabilitation</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv4_li3">Chronic migraine pain relief</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'neurology' })"
+          class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-teal-600 hover:text-white text-slate-700 font-bold text-xs transition border border-slate-200 flex items-center justify-center gap-1.5 group/btn"
+        >
+          <span data-i18n="srv4_btn">Book Neuro Consult</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform"></i>
+        </button>
+      </div>
+
+      <!-- Service 5: Orthopedics & Trauma -->
+      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between group hover:border-teal-500/50 transition-all duration-300">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-sky-50 text-sky-700 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-sky-600 group-hover:text-white transition-all shadow-sm">
+            <i data-lucide="bone" class="w-7 h-7"></i>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-700" data-i18n="srv5_tag">Bone & Joint Care</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2 group-hover:text-teal-700 transition-colors">
+            <span data-i18n="srv5_title">Orthopedics & Fracture Care</span>
+          </h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            <span data-i18n="srv5_desc">Supervised by Prof. Dr. Yasmin Rashid (FRCOG, FCPS). 24/7 surgical trauma management, fracture reduction, knee joint arthritis therapy, and rehabilitation.</span>
+          </p>
+          <ul class="space-y-2 text-xs text-slate-600 mb-6">
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv5_li1">Emergency plaster & bone pinning</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv5_li2">Knee & hip arthritis management</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv5_li3">Physical therapy department</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'orthopedics' })"
+          class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-teal-600 hover:text-white text-slate-700 font-bold text-xs transition border border-slate-200 flex items-center justify-center gap-1.5 group/btn"
+        >
+          <span data-i18n="srv5_btn">Book Orthopedic Slot</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform"></i>
+        </button>
+      </div>
+
+      <!-- Service 6: Pediatrics & Family Health -->
+      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between group hover:border-teal-500/50 transition-all duration-300">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-amber-600 group-hover:text-white transition-all shadow-sm">
+            <i data-lucide="baby" class="w-7 h-7"></i>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-700" data-i18n="srv6_tag">Mother & Child Care</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2 group-hover:text-teal-700 transition-colors">
+            <span data-i18n="srv6_title">Pediatrics & Child Care</span>
+          </h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            <span data-i18n="srv6_desc">Led by Dr. Ayesha Siddiqa (FCPS). Specialized infant nursery, phototherapy for newborn jaundice, childhood vaccinations, and pediatric pneumonia care.</span>
+          </p>
+          <ul class="space-y-2 text-xs text-slate-600 mb-6">
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv6_li1">Newborn phototherapy & incubator care</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv6_li2">Routine EPI vaccination schedule</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="srv6_li3">Child growth and nutrition tracking</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'pediatrics' })"
+          class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-teal-600 hover:text-white text-slate-700 font-bold text-xs transition border border-slate-200 flex items-center justify-center gap-1.5 group/btn"
+        >
+          <span data-i18n="srv6_btn">Book Child Specialist</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform"></i>
+        </button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==================== INTERACTIVE SYMPTOM CHECKER & AI TRIAGE ==================== -->
+  <section id="triage" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+    <!-- Glowing background blurs -->
+    <div class="absolute -top-20 -left-20 w-96 h-96 bg-teal-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-20 -right-20 w-96 h-96 bg-emerald-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left: Explainer -->
+        <div class="lg:col-span-5 space-y-5">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-950 text-teal-300 border border-teal-800">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span data-i18n="triage_badge">Health and Care Triage System</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight" data-i18n="triage_title">
+            Not sure which doctor to visit? Check symptoms instantly.
+          </h2>
+          <p class="text-slate-300 text-sm leading-relaxed" data-i18n="triage_desc">
+            Our clinical triage system helps families in Kot Sultan and Layyah quickly match symptoms with the right specialist, urgency tier, and immediate guidance.
+          </p>
+          <div class="p-4 bg-slate-800/80 rounded-2xl border border-slate-700 text-xs text-slate-300 flex items-start gap-3">
+            <i data-lucide="shield-alert" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5"></i>
+            <p data-i18n="triage_emergency_notice">
+              Emergency Notice: If someone is suffering severe chest pain, road trauma, or sudden unconsciousness, bring them immediately to our 24/7 Emergency Center in Kot Sultan or dial (0606) 820122 or Rescue 1122.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Interactive AI Symptom Input & Live Response -->
+        <div class="lg:col-span-7">
+          <div class="bg-slate-800/95 backdrop-blur-xl p-6 sm:p-8 rounded-3xl border border-slate-700/80 shadow-2xl">
+            
+            <div class="flex items-center justify-between mb-3">
+              <label for="user-symptom-input" class="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
+                <i data-lucide="bot" class="w-4 h-4 text-teal-400"></i>
+                <span data-i18n="triage_input_label">Describe Your Symptoms to the AI Doctor:</span>
+              </label>
+              <span class="text-[11px] text-teal-400 font-semibold bg-teal-950/80 px-2.5 py-0.5 rounded-full border border-teal-800" data-i18n="triage_offline_badge">
+                100% Offline AI Triage
+              </span>
+            </div>
+
+            <!-- Freeform Self Symptoms Input -->
+            <div class="relative mb-3">
+              <textarea 
+                id="user-symptom-input" 
+                rows="3" 
+                data-i18n-placeholder="triage_placeholder"
+                placeholder="Type your symptoms here in your own words (e.g. 'I am feeling chest pressure and breathlessness since morning', or 'My child has 103 fever with shivering and vomiting', 'Severe pain and swelling in right knee after fall')..." 
+                class="w-full px-4 py-3 bg-slate-900/90 border border-slate-700 hover:border-slate-600 focus:border-teal-400 rounded-2xl text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500/50 transition resize-none leading-relaxed"
+              ></textarea>
+            </div>
+
+            <!-- Action Row -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-3 mb-5">
+              <button 
+                type="button" 
+                id="btn-analyze-ai" 
+                class="w-full sm:w-auto py-2.5 px-6 bg-gradient-to-r from-teal-500 via-teal-600 to-emerald-600 hover:from-teal-600 hover:to-emerald-700 text-white font-bold text-xs rounded-xl shadow-lg shadow-teal-900/40 active:scale-95 transition flex items-center justify-center gap-2"
+              >
+                <i data-lucide="sparkles" class="w-4 h-4 text-amber-300"></i>
+                <span data-i18n="triage_btn_analyze">Analyze My Symptoms with AI</span>
+              </button>
+
+              <button 
+                type="button" 
+                id="btn-clear-ai" 
+                class="text-xs text-slate-400 hover:text-white transition py-1 px-3 rounded-lg hover:bg-slate-700/50"
+              >
+                <span data-i18n="triage_btn_clear">Clear Input</span>
+              </button>
+            </div>
+
+            <!-- Quick Auto-Fill Suggestion Chips -->
+            <div class="mb-5 pt-3 border-t border-slate-700/70">
+              <p class="text-[11px] font-semibold text-slate-400 mb-2" data-i18n="triage_chips_label">Or click a common symptom to test AI analysis:</p>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" class="symptom-example-chip py-1.5 px-3 bg-slate-900/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium rounded-lg border border-slate-700 transition" data-text="Severe crushing chest pain radiating to left arm with cold sweat and shortness of breath" data-i18n="triage_chip_1">
+                  Heart & Chest Pain
+                </button>
+                <button type="button" class="symptom-example-chip py-1.5 px-3 bg-slate-900/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium rounded-lg border border-slate-700 transition" data-text="Persistent throbbing migraine headache on one side with dizziness and blurred vision" data-i18n="triage_chip_2">
+                  Migraine & Headache
+                </button>
+                <button type="button" class="symptom-example-chip py-1.5 px-3 bg-slate-900/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium rounded-lg border border-slate-700 transition" data-text="High grade fever 103F with shivering, severe body aches, weakness, and loss of appetite" data-i18n="triage_chip_3">
+                  High Fever & Shivering (Typhoid/Malaria)
+                </button>
+                <button type="button" class="symptom-example-chip py-1.5 px-3 bg-slate-900/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium rounded-lg border border-slate-700 transition" data-text="Severe right knee joint swelling, extreme pain, and inability to bear weight after motorcycle fall" data-i18n="triage_chip_4">
+                  Knee Fracture & Joint Pain
+                </button>
+                <button type="button" class="symptom-example-chip py-1.5 px-3 bg-slate-900/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium rounded-lg border border-slate-700 transition" data-text="Child has high fever, rapid shallow breathing, continuous barking cough, and chest indrawing" data-i18n="triage_chip_5">
+                  Child Cough & Fast Breathing
+                </button>
+                <button type="button" class="symptom-example-chip py-1.5 px-3 bg-slate-900/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium rounded-lg border border-slate-700 transition" data-text="Red itchy skin rash with burning hives spreading across arms and severe facial itching" data-i18n="triage_chip_6">
+                  Skin Allergy & Rash
+                </button>
+                <button type="button" class="symptom-example-chip py-1.5 px-3 bg-slate-900/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium rounded-lg border border-slate-700 transition" data-text="Excessive thirst, frequent urination at night, sudden weight loss, and chronic exhaustion" data-i18n="triage_chip_7">
+                  Sugar & Diabetes Symptoms
+                </button>
+              </div>
+            </div>
+
+            <!-- Dynamic Result Area -->
+            <div id="symptom-empty-state" class="text-center py-7 border-2 border-dashed border-slate-700 rounded-2xl text-slate-400">
+              <i data-lucide="sparkles" class="w-8 h-8 mx-auto mb-2 text-teal-400 opacity-80 animate-pulse"></i>
+              <p class="text-xs font-semibold text-slate-300" data-i18n="triage_empty_title">Enter your symptoms above or click an example.</p>
+              <p class="text-[11px] text-slate-500 mt-0.5" data-i18n="triage_empty_desc">The AI engine will analyze symptoms, evaluate risk level, and recommend the best doctor at Kot Sultan.</p>
+            </div>
+
+            <div id="symptom-result-card" class="hidden text-slate-900">
+              <!-- Rendered dynamically via pure JavaScript -->
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED DOCTORS & SPECIALISTS ==================== -->
+  <section id="doctors" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+      <div class="max-w-2xl">
+        <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200/80" data-i18n="doctors_badge">
+          Our Specialist Medical Faculty
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 tracking-tight" data-i18n="doctors_title">
+          Consult With Renowned Pakistani Specialists
+        </h2>
+        <p class="text-slate-600 text-base mt-2" data-i18n="doctors_desc">
+          Every consultant at Health and Care Kot Sultan holds prestigious FCPS / FRCS qualifications and extensive teaching hospital experience.
+        </p>
+      </div>
+
+      <!-- Department Filter Tabs -->
+      <div class="flex flex-wrap items-center gap-2 p-1.5 bg-slate-100 rounded-2xl overflow-x-auto">
+        <button 
+          onclick="filterDoctors('all', this)"
+          class="doctor-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-teal-700 text-white shadow-md"
+        >
+          <span data-i18n="tab_all">All Specialists</span>
+        </button>
+        <button 
+          onclick="filterDoctors('cardiology', this)"
+          class="doctor-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50"
+        >
+          <span data-i18n="tab_cardiology">Cardiology</span>
+        </button>
+        <button 
+          onclick="filterDoctors('neurology', this)"
+          class="doctor-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50"
+        >
+          <span data-i18n="tab_neurology">Neurosurgery</span>
+        </button>
+        <button 
+          onclick="filterDoctors('pediatrics', this)"
+          class="doctor-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50"
+        >
+          <span data-i18n="tab_pediatrics">Pediatrics</span>
+        </button>
+        <button 
+          onclick="filterDoctors('orthopedics', this)"
+          class="doctor-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50"
+        >
+          <span data-i18n="tab_orthopedics">Orthopedics</span>
+        </button>
+        <button 
+          onclick="filterDoctors('dermatology', this)"
+          class="doctor-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50"
+        >
+          <span data-i18n="tab_dermatology">Dermatology</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Doctors Dynamic Grid -->
+    <div id="doctors-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Populated via app.js -->
+    </div>
+
+    <!-- Bottom Help Strip -->
+    <div class="mt-12 p-6 bg-slate-100/80 rounded-2xl border border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-teal-600 text-white flex items-center justify-center">
+          <i data-lucide="help-circle" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold text-slate-900" data-i18n="doc_banner_title">Need help selecting the right doctor in Kot Sultan?</h4>
+          <p class="text-xs text-slate-500" data-i18n="doc_banner_desc">Our patient help desk is available to assist you with token timings, fee schedules, and specialist availability.</p>
+        </div>
+      </div>
+      <button 
+        onclick="openAppointmentModal({ department: 'general' })"
+        class="py-2.5 px-5 bg-white hover:bg-slate-50 text-slate-800 text-xs font-bold rounded-xl border border-slate-300 shadow-sm transition whitespace-nowrap"
+      >
+        <span data-i18n="qb_submit_btn">Book Token Now</span>
+      </button>
+    </div>
+
+  </section>
+
+  <!-- ==================== WHY CHOOSE US ==================== -->
+  <section id="why-us" class="py-24 bg-slate-100/70 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200/80">
+          <span data-i18n="why_badge">The Health and Care Standard</span>
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 tracking-tight">
+          <span data-i18n="why_title">Modern Medical Facility in Kot Sultan, District Layyah</span>
+        </h2>
+        <p class="text-slate-600 text-base mt-3">
+          <span data-i18n="why_desc">Providing high-standard healthcare locally so residents of Kot Sultan, Karor Lal Esan, and Layyah do not have to endure arduous travel for specialty treatments.</span>
+        </p>
+      </div>
+
+      <!-- Bento-Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        
+        <!-- Bento 1: Large Featured Tile -->
+        <div class="md:col-span-2 lg:col-span-2 bg-white rounded-3xl p-8 border border-slate-200/80 shadow-apex flex flex-col justify-between relative overflow-hidden group">
+          <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-teal-50 rounded-full pointer-events-none group-hover:scale-110 transition-transform"></div>
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center mb-6 shadow-md shadow-teal-600/30">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-teal-700" data-i18n="why_b1_tag">Accredited Clinical Excellence</span>
+            <h3 class="text-2xl font-bold text-slate-900 mt-1 mb-3">
+              <span data-i18n="why_b1_title">PHC Licensed Hospital with Modern Operating Theaters</span>
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed max-w-lg mb-6">
+              <span data-i18n="why_b1_desc">Our hospital features laminar air flow modular operating theaters, clean sterilization units, and dedicated surgical wards compliant with Punjab Healthcare Commission standards.</span>
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 pt-6 border-t border-slate-100">
+            <div>
+              <p class="text-2xl font-extrabold text-teal-700">24/7</p>
+              <p class="text-xs text-slate-500 font-medium" data-i18n="why_b1_s1">Emergency, Labor & Delivery Bay</p>
+            </div>
+            <div>
+              <p class="text-2xl font-extrabold text-emerald-600">100%</p>
+              <p class="text-xs text-slate-500 font-medium" data-i18n="why_b1_s2">Qualified PMDC Consultants</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 2: Digital Lab -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-apex flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-6">
+              <i data-lucide="file-check-2" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600" data-i18n="why_b2_tag">Modern Diagnostic Lab</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">
+              <span data-i18n="why_b2_title">Same-Day Computerized Test Reports</span>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <span data-i18n="why_b2_desc">Automated biochemistry, CBC, hepatitis screening, dengue NS1, lipid profiles, and digital X-rays delivered promptly with SMS alerts.</span>
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-emerald-700">
+            <i data-lucide="check-circle" class="w-4 h-4"></i>
+            <span data-i18n="why_b2_foot">Accurate & Reliable Reports</span>
+          </div>
+        </div>
+
+        <!-- Bento 3: Affordable & Sehat Card -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-apex flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center mb-6">
+              <i data-lucide="credit-card" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-sky-600" data-i18n="why_b3_tag">Patient-Friendly Care</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">
+              <span data-i18n="why_b3_title">Affordable Fees & Sehat Card Desk</span>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <span data-i18n="why_b3_desc">Nominal OPD fees (Rs. 1,200 - 2,000) with subsidized care packages for deserving families and Sehat Sahulat assistance desk.</span>
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-sky-700">
+            <i data-lucide="heart" class="w-4 h-4"></i>
+            <span data-i18n="why_b3_foot">Compassionate Community Care</span>
+          </div>
+        </div>
+
+        <!-- Bento 4: 24/7 Ambulance Fleet -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-apex flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center mb-6">
+              <i data-lucide="ambulance" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-600" data-i18n="why_b4_tag">Ambulance Service</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1 mb-2">
+              <span data-i18n="why_b4_title">Equipped Mobile Ambulance</span>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <span data-i18n="why_b4_desc">24/7 ambulance service with oxygen support, emergency medication, and trained paramedic staff covering Kot Sultan and surrounding villages.</span>
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-rose-600">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            <span data-i18n="why_b4_foot">Call: (0606) 820122</span>
+          </div>
+        </div>
+
+        <!-- Bento 5: Address Banner -->
+        <div class="md:col-span-2 lg:col-span-3 bg-gradient-to-r from-teal-900 to-slate-900 text-white rounded-3xl p-8 border border-slate-800 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="space-y-3 max-w-xl">
+            <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-800/80 text-teal-300">
+              <span data-i18n="why_b5_tag">Prime Accessible Location</span>
+            </span>
+            <h3 class="text-2xl font-bold text-white">
+              <span data-i18n="why_b5_title">Centrally Located on Main Indus Highway, Kot Sultan</span>
+            </h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              <span data-i18n="why_b5_desc">Easy road access from Layyah city, Karor Lal Esan, Fatehpur, and Chowk Azam with ample parking, wheelchair ramps, and 24-hour backup solar generator power.</span>
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-4 whitespace-nowrap">
+            <button 
+              onclick="openAppointmentModal({ department: 'general' })"
+              class="py-3 px-6 bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold rounded-xl shadow transition"
+            >
+              <span data-i18n="why_b5_btn">Get Directions & Visit</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Live Clinical Numbers Strip -->
+      <div class="mt-14 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
+          <p class="text-3xl sm:text-4xl font-extrabold text-teal-700">15,000+</p>
+          <p class="text-xs font-semibold text-slate-500 mt-1" data-i18n="stat_1_lbl">Patients Treated</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
+          <p class="text-3xl sm:text-4xl font-extrabold text-slate-900">99.2%</p>
+          <p class="text-xs font-semibold text-slate-500 mt-1" data-i18n="stat_2_lbl">Patient Satisfaction</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
+          <p class="text-3xl sm:text-4xl font-extrabold text-emerald-600">24/7</p>
+          <p class="text-xs font-semibold text-slate-500 mt-1" data-i18n="stat_3_lbl">Emergency & Lab</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
+          <p class="text-3xl sm:text-4xl font-extrabold text-sky-600" data-i18n="stat_4_val">&lt; 5 min</p>
+          <p class="text-xs font-semibold text-slate-500 mt-1" data-i18n="stat_4_lbl">Emergency Triage</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== HEALTH RISK & BMI ASSESSOR ==================== -->
+  <section id="health-tools" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="bg-gradient-to-br from-teal-900 via-teal-950 to-slate-950 text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+      <!-- Ambient blurs -->
+      <div class="absolute top-0 right-0 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Info Column -->
+        <div class="lg:col-span-5 space-y-4">
+          <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-800 text-teal-300 border border-teal-700" data-i18n="bmi_badge">
+            Health Checkup Tools
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight" data-i18n="bmi_title">
+            Check Your BMI & Health Risk Score
+          </h2>
+          <p class="text-slate-300 text-xs sm:text-sm leading-relaxed" data-i18n="bmi_desc">
+            Diabetes, hypertension, and uric acid are prevalent in our region. Calculate your Body Mass Index (BMI) to understand your cardiovascular and metabolic health risk.
+          </p>
+          <div class="flex items-center gap-3 text-xs text-slate-400 pt-2">
+            <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> <span data-i18n="bmi_perk_1">Instant Calculation</span></span>
+            <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> <span data-i18n="bmi_perk_2">Free & Confidential</span></span>
+          </div>
+        </div>
+
+        <!-- Calculator Card -->
+        <div class="lg:col-span-7 bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-xl">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5">
+            
+            <!-- Height -->
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1 uppercase tracking-wide" data-i18n="bmi_lbl_height">
+                Height (cm)
+              </label>
+              <input 
+                type="number" 
+                id="bmi-height" 
+                placeholder="e.g. 172" 
+                value="172"
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-teal-500"
+              />
+            </div>
+
+            <!-- Weight -->
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1 uppercase tracking-wide" data-i18n="bmi_lbl_weight">
+                Weight (kg)
+              </label>
+              <input 
+                type="number" 
+                id="bmi-weight" 
+                placeholder="e.g. 70" 
+                value="70"
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-teal-500"
+              />
+            </div>
+
+            <!-- Age -->
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1 uppercase tracking-wide" data-i18n="bmi_lbl_age">
+                Age
+              </label>
+              <input 
+                type="number" 
+                id="bmi-age" 
+                placeholder="e.g. 38" 
+                value="38"
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-teal-500"
+              />
+            </div>
+
+          </div>
+
+          <button 
+            type="button" 
+            id="bmi-calc-btn" 
+            class="w-full py-3 px-5 bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs rounded-xl shadow-md transition flex items-center justify-center gap-2"
+          >
+            <i data-lucide="calculator" class="w-4 h-4"></i>
+            <span data-i18n="bmi_btn_calc">Calculate Health Risk & BMI</span>
+          </button>
+
+          <!-- Result Display -->
+          <div id="bmi-result-display" class="mt-5">
+            <!-- Populated via JS -->
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==================== PATIENT TESTIMONIALS & RECOVERY STORIES ==================== -->
+  <section id="testimonials" class="py-24 bg-slate-100/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div class="max-w-2xl">
+          <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200/80">
+            <span data-i18n="stories_badge">Real Patient Journeys</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 tracking-tight">
+            <span data-i18n="stories_title">Patient Stories from Kot Sultan & District Layyah</span>
+          </h2>
+          <p class="text-slate-600 text-base mt-2">
+            <span data-i18n="stories_desc">Read authentic feedback from families who received clinical care at Health and Care Hospital.</span>
+          </p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="flex items-center gap-2 p-1.5 bg-white border border-slate-200/80 rounded-2xl overflow-x-auto shadow-sm">
+          <button data-dept="all" class="testimonial-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-teal-700 text-white shadow-sm">
+            <span data-i18n="stories_tab_all">All Reviews</span>
+          </button>
+          <button data-dept="cardiology" class="testimonial-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50">
+            <span data-i18n="tab_cardiology">Cardiology</span>
+          </button>
+          <button data-dept="orthopedics" class="testimonial-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50">
+            <span data-i18n="tab_orthopedics">Orthopedics</span>
+          </button>
+          <button data-dept="telehealth" class="testimonial-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50">
+            <span data-i18n="stories_tab_tele">Telehealth</span>
+          </button>
+          <button data-dept="pediatrics" class="testimonial-tab-btn py-2 px-4 rounded-xl text-xs font-bold transition bg-white text-slate-600 hover:bg-slate-50">
+            <span data-i18n="tab_pediatrics">Pediatrics</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Testimonial Grid -->
+      <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+        <!-- Rendered via JS -->
+      </div>
+
+      <!-- Patient Feedback Submission Drawer/Toggle -->
+      <div class="mt-10 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-apex">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900" data-i18n="fb_banner_title">Share Your Experience at Health and Care</h3>
+            <p class="text-xs text-slate-500" data-i18n="fb_banner_desc">Your feedback helps families across Kot Sultan &amp; District Layyah choose trusted care.</p>
+          </div>
+          <button type="button" onclick="document.getElementById('feedback-form-wrap').classList.toggle('hidden')" class="px-5 py-2.5 bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 font-bold text-xs rounded-xl transition whitespace-nowrap">
+            <span data-i18n="fb_toggle_btn">Write Patient Feedback</span>
+          </button>
+        </div>
+        <div id="feedback-form-wrap" class="hidden mt-6 pt-6 border-t border-slate-100">
+          <form id="feedback-form" class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="fb_lbl_name">Your Name *</label>
+              <input type="text" id="fb-name" required data-i18n-placeholder="fb_ph_name" placeholder="e.g. Muhammad Tariq" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="fb_lbl_dept">Department</label>
+              <select id="fb-dept" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
+                <option value="general">General Medicine</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="pediatrics">Pediatrics</option>
+                <option value="telehealth">Telehealth</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="fb_lbl_treatment">Treatment Received</label>
+              <input type="text" id="fb-treatment" data-i18n-placeholder="fb_ph_treatment" placeholder="e.g. OPD Checkup" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="fb_lbl_rating">Rating</label>
+              <select id="fb-rating" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
+                <option value="5">5 Stars — Excellent</option>
+                <option value="4">4 Stars — Very Good</option>
+                <option value="3">3 Stars — Good</option>
+                <option value="2">2 Stars — Fair</option>
+                <option value="1">1 Star — Needs Improvement</option>
+              </select>
+            </div>
+            <div class="sm:col-span-3">
+              <textarea id="fb-comments" rows="2" required data-i18n-placeholder="fb_ph_comments" placeholder="Share your experience with our doctors and staff..." class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+            </div>
+            <div class="flex items-end">
+              <button type="submit" class="w-full py-3 bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs rounded-xl shadow transition"><span data-i18n="fb_submit_btn">Submit Feedback</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== HEALTH PLANS & MEMBERSHIP PACKAGES ==================== -->
+  <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200/80">
+        <span data-i18n="plans_badge">Preventive Care Packages</span>
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 tracking-tight">
+        <span data-i18n="plans_title">Transparent Clinical Care Tiers</span>
+      </h2>
+      <p class="text-slate-600 text-base mt-3">
+        <span data-i18n="plans_desc">Comprehensive health coverage for individuals and families in Kot Sultan and Layyah.</span>
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+      
+      <!-- Tier 1: Essential Wellness -->
+      <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-slate-200">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900" data-i18n="plan1_title">Essential Wellness</h3>
+          <p class="text-xs text-slate-500 mb-6" data-i18n="plan1_desc">Designed for individuals seeking regular preventive checkups.</p>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-3xl font-extrabold text-slate-900">Rs. 1,500</span>
+            <span class="text-xs text-slate-500 font-semibold" data-i18n="plan_per_month">/ month</span>
+          </div>
+          <ul class="space-y-3 text-xs text-slate-600 mb-8">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan1_li1">2 Free OPD Specialist consultations</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan1_li2">Complete Blood Count (CBC) & Sugar test</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan1_li3">15% discount on hospital pharmacy</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan1_li4">Free blood pressure & ECG screening</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'general' })"
+          class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs rounded-xl transition"
+        >
+          <span data-i18n="plan1_btn">Select Essential Package</span>
+        </button>
+      </div>
+
+      <!-- Tier 2: Family Complete Care (Highlighted) -->
+      <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border-2 border-teal-500 shadow-xl relative bg-white scale-105 z-10">
+        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-teal-600 to-emerald-600 text-white text-[11px] font-extrabold uppercase tracking-wider py-1 px-4 rounded-full shadow-md">
+          <span data-i18n="plan2_badge">Recommended Family Plan</span>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 mt-2" data-i18n="plan2_title">Family Complete Care</h3>
+          <p class="text-xs text-slate-500 mb-6" data-i18n="plan2_desc">Complete coverage for up to 6 family members.</p>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-3xl font-extrabold text-teal-800">Rs. 3,500</span>
+            <span class="text-xs text-slate-500 font-semibold" data-i18n="plan_per_month">/ month</span>
+          </div>
+          <ul class="space-y-3 text-xs text-slate-700 mb-8">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-teal-600"></i> <span data-i18n="plan2_li1">Unlimited Emergency triage visits</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-teal-600"></i> <span data-i18n="plan2_li2">Free Child immunization & growth checkups</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-teal-600"></i> <span data-i18n="plan2_li3">25% discount on all ultrasound & lab tests</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-teal-600"></i> <span data-i18n="plan2_li4">Priority doctor consultation tokens</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-teal-600"></i> <span data-i18n="plan2_li5">Free local ambulance transport within Kot Sultan</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'general' })"
+          class="w-full py-3 bg-gradient-to-r from-teal-600 to-teal-800 hover:from-teal-700 hover:to-teal-900 text-white font-bold text-xs rounded-xl shadow-md transition"
+        >
+          <span data-i18n="plan2_btn">Enroll Family Package</span>
+        </button>
+      </div>
+
+      <!-- Tier 3: Executive Longevity -->
+      <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-slate-200">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900" data-i18n="plan3_title">Executive Diabetes & Heart Care</h3>
+          <p class="text-xs text-slate-500 mb-6" data-i18n="plan3_desc">Comprehensive chronic disease protocol for elderly parents.</p>
+          <div class="flex items-baseline gap-1 mb-6">
+            <span class="text-3xl font-extrabold text-slate-900">Rs. 7,500</span>
+            <span class="text-xs text-slate-500 font-semibold" data-i18n="plan_per_month">/ month</span>
+          </div>
+          <ul class="space-y-3 text-xs text-slate-600 mb-8">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan3_li1">Monthly HbA1c, Kidney Function & Lipid Profile</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan3_li2">24/7 on-call senior medical officer access</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan3_li3">Echocardiography & Color Doppler once per year</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> <span data-i18n="plan3_li4">Private air-conditioned inpatient room priority</span>
+            </li>
+          </ul>
+        </div>
+        <button 
+          onclick="openAppointmentModal({ department: 'general' })"
+          class="w-full py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs rounded-xl transition"
+        >
+          <span data-i18n="plan3_btn">Select Executive Plan</span>
+        </button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==================== HEALTH BLOG & WELLNESS INSIGHTS ==================== -->
+  <section id="insights" class="py-24 bg-slate-100/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200/80">
+            <span data-i18n="tips_badge">Health Awareness</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 tracking-tight">
+            <span data-i18n="tips_title">Clinical Health Tips for Layyah & Punjab</span>
+          </h2>
+        </div>
+        <span class="text-xs font-bold text-teal-700">
+          <span data-i18n="tips_sub">Curated by Health and Care Medical Faculty</span>
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Article 1 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="h-48 overflow-hidden">
+              <img 
+                src="images/blog-1.jpg" 
+                alt="Heart Health in Punjab" 
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                onerror="this.src='images/dr-tariq.jpg'"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-2.5 py-0.5 bg-rose-50 text-rose-700 text-[11px] font-bold rounded" data-i18n="blog1_cat">Cardiology</span>
+                <span class="text-slate-400 text-xs" data-i18n="blog1_read">• 5 min read</span>
+              </div>
+              <h3 class="font-bold text-slate-900 text-base leading-snug mb-2 hover:text-teal-700 transition">
+                <span data-i18n="blog1_title">Early Warning Signs of Heart Disease & Dietary Habits in Southern Punjab</span>
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                <span data-i18n="blog1_desc">High ghee consumption, smoking, and sedentary routines increase cardiac risk. Learn how subtle breathlessness on stairs indicates underlying coronary blockage.</span>
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-0 border-t border-slate-100 flex items-center justify-between mt-auto">
+            <span class="text-xs font-semibold text-slate-800" data-i18n="doc_tariq_short">Prof. Dr. Muhammad Tariq</span>
+            <span class="text-[11px] text-slate-400" data-i18n="blog1_dept">Cardiology Dept</span>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="h-48 overflow-hidden">
+              <img 
+                src="images/blog-2.jpg" 
+                alt="Diabetes & Seasonal Illness" 
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                onerror="this.src='images/dr-bilal.jpg'"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-2.5 py-0.5 bg-indigo-50 text-indigo-700 text-[11px] font-bold rounded" data-i18n="blog2_cat">Internal Medicine</span>
+                <span class="text-slate-400 text-xs" data-i18n="blog2_read">• 6 min read</span>
+              </div>
+              <h3 class="font-bold text-slate-900 text-base leading-snug mb-2 hover:text-teal-700 transition">
+                <span data-i18n="blog2_title">Preventing Seasonal Dengue, Typhoid & Diabetes Complications</span>
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                <span data-i18n="blog2_desc">Practical steps on clean water sanitation, mosquito avoidance, and keeping HbA1c below 7.0 to prevent kidney and nerve damage.</span>
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-0 border-t border-slate-100 flex items-center justify-between mt-auto">
+            <span class="text-xs font-semibold text-slate-800" data-i18n="doc_faisal_short">Dr. Faisal Sultan</span>
+            <span class="text-[11px] text-slate-400" data-i18n="blog2_dept">Medicine & ID Dept</span>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="h-48 overflow-hidden">
+              <img 
+                src="images/blog-3.jpg" 
+                alt="Childhood Immunization" 
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                onerror="this.src='images/dr-ayesha.jpg'"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-2.5 py-0.5 bg-amber-50 text-amber-800 text-[11px] font-bold rounded" data-i18n="blog3_cat">Pediatrics</span>
+                <span class="text-slate-400 text-xs" data-i18n="blog3_read">• 4 min read</span>
+              </div>
+              <h3 class="font-bold text-slate-900 text-base leading-snug mb-2 hover:text-teal-700 transition">
+                <span data-i18n="blog3_title">Child Immunization (EPI) & Winter Pneumonia Protection</span>
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                <span data-i18n="blog3_desc">Essential vaccines every mother in Kot Sultan and Layyah should ensure for their infant, and how to spot early fast breathing in pneumonia.</span>
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-0 border-t border-slate-100 flex items-center justify-between mt-auto">
+            <span class="text-xs font-semibold text-slate-800" data-i18n="doc_ayesha_short">Dr. Ayesha Siddiqa</span>
+            <span class="text-[11px] text-slate-400" data-i18n="blog3_dept">Pediatrics Dept</span>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT US SECTION ==================== -->
+  <section id="contact" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-5">
+        <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200/80">
+          <span data-i18n="contact_badge">Get In Touch</span>
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          <span data-i18n="contact_title">Contact Health and Care Hospital</span>
+        </h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          <span data-i18n="contact_desc">Have questions regarding OPD timings, diagnostic lab charges, specialist availability, or Sehat Sahulat assistance in Kot Sultan? Send a message directly to our hospital administration desk.</span>
+        </p>
+        <div class="space-y-3 pt-2">
+          <div class="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-slate-900" data-i18n="contact_campus_lbl">Hospital Campus</p>
+              <p class="text-xs text-slate-500" data-i18n="contact_campus_val">Main Indus Highway, Kot Sultan, District Layyah</p>
+            </div>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center flex-shrink-0">
+              <i data-lucide="phone-call" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-slate-900" data-i18n="contact_desk_lbl">Emergency &amp; Help Desk</p>
+              <p class="text-xs text-slate-500">(0606) 820122 • WhatsApp: 0300-1234567</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 bg-white border border-slate-200/80 shadow-apex-lg">
+          <h3 class="text-xl font-bold text-slate-900 mb-1" data-i18n="contact_form_title">Send Us a Message</h3>
+          <p class="text-xs text-slate-500 mb-6" data-i18n="contact_form_sub">Our administration team reviews and responds to all inquiries promptly.</p>
+          <form id="contact-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="contact_lbl_name">Your Full Name *</label>
+                <input type="text" id="contact-name" required data-i18n-placeholder="contact_ph_name" placeholder="e.g. Muhammad Bilal" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="contact_lbl_email">Email Address *</label>
+                <input type="email" id="contact-email" required data-i18n-placeholder="contact_ph_email" placeholder="e.g. bilal@example.com" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="contact_lbl_phone">Phone Number</label>
+                <input type="tel" id="contact-phone" data-i18n-placeholder="contact_ph_phone" placeholder="e.g. 0300-1234567" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="contact_lbl_subject">Subject *</label>
+                <input type="text" id="contact-subject" required data-i18n-placeholder="contact_ph_subject" placeholder="e.g. OPD Timing / Lab Inquiry" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="contact_lbl_msg">Message *</label>
+              <textarea id="contact-message" rows="3" required data-i18n-placeholder="contact_ph_msg" placeholder="Write your question or message..." class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3.5 bg-gradient-to-r from-teal-600 to-teal-800 hover:from-teal-700 hover:to-teal-900 text-white font-bold text-xs rounded-xl shadow-lg shadow-teal-700/20 transition flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span data-i18n="contact_btn_send">Send Message to Hospital Desk</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MODERN HEALTHCARE FOOTER ==================== -->
+  <footer class="bg-slate-950 text-slate-400 text-xs pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Top Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Brand Info (Col 4) -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-600 to-emerald-500 flex items-center justify-center text-white font-bold">
+              +
+            </div>
+            <div>
+              <span class="text-xl font-extrabold text-white tracking-tight block" data-i18n="brand_name">Health and Care</span>
+              <span class="text-[10px] text-slate-400 uppercase tracking-widest block" data-i18n="brand_hospital">Hospital & Diagnostic Center</span>
+            </div>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-sm" data-i18n="footer_desc">
+            Health and Care is a premier hospital and diagnostic complex in Kot Sultan, District Layyah, dedicated to bringing experienced Pakistani medical specialists and emergency services to your doorstep.
+          </p>
+          <div class="flex flex-wrap items-center gap-2 pt-2">
+            <span class="px-2.5 py-1 bg-slate-900 text-slate-300 rounded border border-slate-800 text-[10px] font-bold" data-i18n="footer_phc_badge">PHC Licensed</span>
+            <span class="px-2.5 py-1 bg-slate-900 text-slate-300 rounded border border-slate-800 text-[10px] font-bold" data-i18n="footer_pmdc_badge">PMDC Verified Doctors</span>
+            <span class="px-2.5 py-1 bg-slate-900 text-slate-300 rounded border border-slate-800 text-[10px] font-bold" data-i18n="footer_iso_badge">ISO 9001:2025 Lab</span>
+          </div>
+        </div>
+
+        <!-- Clinical Specialties (Col 2) -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-white font-bold text-xs uppercase tracking-wider" data-i18n="footer_depts">Clinical Centers</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><a href="#services" class="hover:text-teal-400 transition" data-i18n="srv_cardio_title">Cardiology & ECG</a></li>
+            <li><a href="#services" class="hover:text-teal-400 transition" data-i18n="srv_neuro_title">Neurosurgery & Spine</a></li>
+            <li><a href="#services" class="hover:text-teal-400 transition" data-i18n="srv_ortho_title">Orthopedics & Fracture</a></li>
+            <li><a href="#services" class="hover:text-teal-400 transition" data-i18n="srv_peds_title">Pediatric Nursery</a></li>
+            <li><a href="#services" class="hover:text-teal-400 transition" data-i18n="tab_dermatology">Dermatology & Laser</a></li>
+            <li><a href="#services" class="hover:text-teal-400 transition" data-i18n="tab_all">Internal Medicine</a></li>
+          </ul>
+        </div>
+
+        <!-- Patient Resources (Col 2) -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-white font-bold text-xs uppercase tracking-wider" data-i18n="footer_quick_links">Hospital Resources</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><button class="open-portal-btn hover:text-teal-400 transition text-left" data-i18n="top_ticker_portal">Digital Records Portal</button></li>
+            <li><a href="#triage" class="hover:text-teal-400 transition" data-i18n="nav_triage">Symptom Triage Tool</a></li>
+            <li><a href="#health-tools" class="hover:text-teal-400 transition" data-i18n="nav_health_tools">BMI Health Assessor</a></li>
+            <li><a href="#doctors" class="hover:text-teal-400 transition" data-i18n="nav_doctors">Pakistani Doctors</a></li>
+            <li><a href="#why-us" class="hover:text-teal-400 transition" data-i18n="nav_why_us">Diagnostic Lab Tests</a></li>
+            <li><a href="#why-us" class="hover:text-teal-400 transition" data-i18n="footer_ambulance_link">24/7 Ambulance Fleet</a></li>
+          </ul>
+        </div>
+
+        <!-- Hospital Campus Address & Hotline (Col 4) -->
+        <div class="lg:col-span-4 space-y-4">
+          <h4 class="text-white font-bold text-xs uppercase tracking-wider" data-i18n="footer_contact_title">Hospital Location & Emergency</h4>
+          <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-bold text-white" data-i18n="brand_name">Health and Care Hospital</span>
+              <span class="text-emerald-400 font-semibold flex items-center gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> <span data-i18n="footer_open_247">Open 24/7</span>
+              </span>
+            </div>
+            <p class="text-slate-300 text-xs font-semibold" data-i18n="footer_addr">Main Indus Highway, Kot Sultan, District Layyah, Punjab, Pakistan</p>
+            <p class="text-red-400 font-bold text-xs pt-1" data-i18n="footer_em_phone">Emergency Dispatch: (0606) 820122 / 0300-1234567</p>
+            <p class="text-slate-400 text-[11px]" data-i18n="footer_rescue">Rescue 1122 Connected • 24/7 Pharmacy on Premises</p>
+          </div>
+
+          <!-- Newsletter Pill -->
+          <div>
+            <p class="text-white font-bold text-xs mb-2" data-i18n="footer_news_title">Subscribe to Health Alerts & Camp Schedules</p>
+            <form onsubmit="subscribeNewsletter(event)" class="flex items-center gap-2">
+              <input 
+                type="email" 
+                id="newsletter-email" 
+                required 
+                data-i18n-placeholder="footer_news_ph" placeholder="Enter your email or mobile" 
+                class="w-full px-3.5 py-2.5 bg-slate-900 border border-slate-800 rounded-xl text-xs text-white focus:outline-none focus:border-teal-500"
+              />
+              <button 
+                type="submit" 
+                class="px-4 py-2.5 bg-teal-600 hover:bg-teal-500 text-white font-bold text-xs rounded-xl transition whitespace-nowrap"
+              >
+                <span data-i18n="footer_news_btn">Subscribe</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Legal & Emergency Disclaimer Bottom Bar -->
+      <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
+        <p data-i18n="footer_copyright">© 2026 Health and Care Hospital, Kot Sultan, Layyah. All rights reserved. 100% Offline Medical Platform.</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <span class="text-slate-300 font-medium" data-i18n="brand_sub">Kot Sultan, Layyah, Punjab</span>
+          <span class="text-slate-500">•</span>
+          <a href="#" class="hover:text-slate-200 transition" data-i18n="footer_privacy">Privacy Policy</a>
+          <span class="text-slate-500">•</span>
+          <a href="#" class="hover:text-slate-200 transition" data-i18n="footer_terms">Terms of Clinical Care</a>
+        </div>
+      </div>
+
+      <div class="mt-4 p-3 bg-slate-900/50 rounded-xl border border-slate-800/80 text-[10px] text-slate-400 leading-relaxed text-center sm:text-left">
+        <span data-i18n="footer_notice">Hospital Address & Notice: Health and Care Hospital, Main Indus Highway, Kot Sultan, District Layyah, Punjab, Pakistan. In acute emergencies, contact Rescue 1122 or visit our 24/7 Trauma and Emergency Ward immediately.</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== APPOINTMENT BOOKING MODAL ==================== -->
+  <div id="appointment-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto border border-slate-200 relative">
+      
+      <!-- Modal Close Button -->
+      <button 
+        id="close-appointment-modal" 
+        class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 hover:text-slate-900 flex items-center justify-center transition z-20"
+      >
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <!-- VIEW 1: BOOKING FORM -->
+      <div id="appointment-form-card" class="p-6 sm:p-8">
+        
+        <div class="mb-6">
+          <span class="px-3 py-1 bg-teal-50 text-teal-800 text-xs font-bold rounded-lg border border-teal-200/80">
+            <span data-i18n="modal_badge">Health and Care OPD Booking — Kot Sultan, Layyah</span>
+          </span>
+          <h3 class="text-2xl font-bold text-slate-900 mt-2" data-i18n="modal_title">Reserve a Doctor's Token</h3>
+          <p class="text-xs text-slate-500" data-i18n="modal_subtitle">Select doctor, date, and preferred time slot for OPD in Kot Sultan.</p>
+        </div>
+
+        <form id="appointment-form" class="space-y-4">
+          
+          <!-- Consultation Mode -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-2 uppercase tracking-wide">
+              <span data-i18n="modal_mode_lbl">Consultation Mode</span>
+            </label>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="modal-visit-type" value="Hospital OPD (Kot Sultan)" checked class="peer sr-only" />
+                <div class="p-3 border border-slate-200 peer-checked:border-teal-600 peer-checked:bg-teal-50/50 rounded-xl flex items-center gap-2.5 transition">
+                  <i data-lucide="building-2" class="w-4 h-4 text-teal-700"></i>
+                  <div>
+                    <p class="text-xs font-bold text-slate-900" data-i18n="modal_type_clinic">Hospital OPD</p>
+                    <p class="text-[10px] text-slate-500" data-i18n="modal_type_clinic_sub">Kot Sultan Campus, Layyah</p>
+                  </div>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="modal-visit-type" value="Online Telehealth Video" class="peer sr-only" />
+                <div class="p-3 border border-slate-200 peer-checked:border-teal-600 peer-checked:bg-teal-50/50 rounded-xl flex items-center gap-2.5 transition">
+                  <i data-lucide="video" class="w-4 h-4 text-teal-700"></i>
+                  <div>
+                    <p class="text-xs font-bold text-slate-900" data-i18n="modal_type_tele">Online Telehealth</p>
+                    <p class="text-[10px] text-slate-500" data-i18n="modal_type_tele_sub">Video Call on WhatsApp / Portal</p>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Patient Contact Info Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="modal_name_lbl">Patient Full Name *</label>
+              <input 
+                type="text" 
+                id="modal-patient-name" 
+                required 
+                data-i18n-placeholder="modal_name_ph" placeholder="e.g. Muhammad Aslam" 
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-teal-500"
+              />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="modal_phone_lbl">Mobile Phone (e.g. 0300-XXXXXXX) *</label>
+              <input 
+                type="tel" 
+                id="modal-patient-phone" 
+                required 
+                data-i18n-placeholder="modal_phone_ph" placeholder="e.g. 0300-1234567" 
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-teal-500"
+              />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="contact_lbl_email">Email Address *</label>
+              <input 
+                type="email" 
+                id="modal-patient-email" 
+                required
+                data-i18n-placeholder="modal_email_ph" placeholder="e.g. aslam@example.com" 
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-teal-500"
+              />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="modal_date_lbl">Preferred Date *</label>
+              <input 
+                type="date" 
+                id="modal-date" 
+                required 
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-teal-500"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="modal_addr_lbl">Patient Area / Village (Optional)</label>
+            <input 
+              type="text" 
+              id="modal-patient-address" 
+              data-i18n-placeholder="modal_addr_ph" placeholder="e.g. Kot Sultan City, District Layyah" 
+              class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-teal-500"
+            />
+          </div>
+
+          <!-- Department and Doctor -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="fb_lbl_dept">Department</label>
+              <select 
+                id="modal-department" 
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-teal-500"
+              >
+                <option value="cardiology">Cardiology & Heart Care</option>
+                <option value="neurology">Neurosurgery & Spine</option>
+                <option value="pediatrics">Pediatrics (Child Specialist)</option>
+                <option value="orthopedics">Orthopedics & Fractures</option>
+                <option value="dermatology">Dermatology (Skin & Laser)</option>
+                <option value="general">Internal Medicine & Diabetes</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="modal_doc_lbl">Doctor / Specialist</label>
+              <select 
+                id="modal-doctor" 
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-teal-500"
+              >
+                <!-- Populated via JS -->
+              </select>
+            </div>
+          </div>
+
+          <!-- Time Slot Selection Chips -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5 uppercase tracking-wide">
+              <span data-i18n="modal_slot_lbl">Select OPD Time Slot</span>
+            </label>
+            <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+              <button type="button" data-time="09:00 AM" class="time-slot-pill py-2 px-2 border rounded-xl text-xs font-bold text-center bg-white border-slate-200 hover:border-teal-500">
+                09:00 AM
+              </button>
+              <button type="button" data-time="10:30 AM" class="time-slot-pill py-2 px-2 border rounded-xl text-xs font-bold text-center bg-teal-600 text-white border-teal-600 shadow-sm">
+                10:30 AM
+              </button>
+              <button type="button" data-time="11:45 AM" class="time-slot-pill py-2 px-2 border rounded-xl text-xs font-bold text-center bg-white border-slate-200 hover:border-teal-500">
+                11:45 AM
+              </button>
+              <button type="button" data-time="03:00 PM" class="time-slot-pill py-2 px-2 border rounded-xl text-xs font-bold text-center bg-white border-slate-200 hover:border-teal-500">
+                03:00 PM
+              </button>
+              <button type="button" data-time="04:30 PM" class="time-slot-pill py-2 px-2 border rounded-xl text-xs font-bold text-center bg-white border-slate-200 hover:border-teal-500">
+                04:30 PM
+              </button>
+              <button type="button" data-time="06:00 PM" class="time-slot-pill py-2 px-2 border rounded-xl text-xs font-bold text-center bg-white border-slate-200 hover:border-teal-500">
+                06:00 PM
+              </button>
+            </div>
+          </div>
+
+          <!-- Brief Notes / Symptoms -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="modal_sym_lbl">Brief Symptoms or Medical Problem</label>
+            <textarea 
+              id="modal-symptoms" 
+              rows="2" 
+              data-i18n-placeholder="modal_sym_ph" placeholder="Describe your fever, pain, or chief complaint..." 
+              class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500"
+            ></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-3">
+            <button 
+              type="submit" 
+              class="w-full py-3.5 bg-gradient-to-r from-teal-600 to-teal-800 hover:from-teal-700 hover:to-teal-900 text-white font-bold text-xs rounded-xl shadow-lg shadow-teal-700/25 transition flex items-center justify-center gap-2"
+            >
+              <i data-lucide="check-circle" class="w-4 h-4"></i>
+              <span data-i18n="modal_submit_btn">Confirm & Book OPD Token</span>
+            </button>
+            <p class="text-[11px] text-slate-400 text-center mt-2 flex items-center justify-center gap-1">
+              <i data-lucide="lock" class="w-3 h-3 text-emerald-600"></i> <span data-i18n="modal_fee_note">No advance payment required online. Pay token fee at reception.</span>
+            </p>
+          </div>
+
+        </form>
+
+      </div>
+
+      <!-- VIEW 2: CONFIRMATION SUCCESS PASS (Initially Hidden) -->
+      <div id="appointment-confirmation-card" class="hidden">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== DOCTOR BIO / PROFILE MODAL ==================== -->
+  <div id="doctor-bio-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div id="doctor-bio-content" class="bg-white rounded-3xl shadow-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto border border-slate-200">
+      <!-- Injected by app.js -->
+    </div>
+  </div>
+
+  <!-- ==================== PATIENT PORTAL AUTH MODAL (SIGN IN & CREATE ACCOUNT) ==================== -->
+  <div id="patient-portal-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full max-h-[92vh] overflow-y-auto border border-slate-200 relative">
+      
+      <!-- Top Gradient Header -->
+      <div class="bg-gradient-to-r from-teal-800 via-teal-700 to-emerald-700 text-white px-6 py-5 rounded-t-3xl relative">
+        <button id="close-portal-modal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-white/15 backdrop-blur-sm flex items-center justify-center border border-white/20">
+            <i data-lucide="shield-check" class="w-6 h-6 text-emerald-300"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-teal-200 block" data-i18n="portal_badge">Health and Care Digital Portal</span>
+            <h3 id="portal-modal-heading" class="text-lg font-extrabold leading-tight" data-i18n="portal_heading_login">Patient &amp; Staff Sign In</h3>
+          </div>
+        </div>
+
+        <!-- Primary Auth Mode Tabs: Sign In vs Create Patient Account -->
+        <div class="grid grid-cols-2 p-1 bg-slate-950/30 rounded-xl mt-4 text-xs font-bold text-center gap-1">
+          <button type="button" id="auth-mode-login-tab" onclick="switchPortalMode('login')" class="py-2 rounded-lg bg-white text-teal-900 shadow-sm transition flex items-center justify-center gap-1.5">
+            <i data-lucide="log-in" class="w-3.5 h-3.5"></i>
+            <span data-i18n="portal_tab_login">Sign In</span>
+          </button>
+          <button type="button" id="auth-mode-register-tab" onclick="switchPortalMode('register')" class="py-2 rounded-lg text-teal-100 hover:text-white transition flex items-center justify-center gap-1.5">
+            <i data-lucide="user-plus" class="w-3.5 h-3.5"></i>
+            <span data-i18n="portal_tab_register">Create Patient Account</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-7">
+        <!-- VIEW 1: SIGN IN -->
+        <div id="portal-login-view">
+          <!-- Role Sub-Tabs -->
+          <div class="grid grid-cols-2 p-1 bg-slate-100 rounded-xl mb-5 text-xs font-bold text-center">
+            <button type="button" id="portal-tab-patient" class="py-2 rounded-lg bg-white text-slate-900 shadow-sm transition">
+              <span data-i18n="portal_role_patient">Patient Sign-In</span>
+            </button>
+            <button type="button" id="portal-tab-doctor" class="py-2 rounded-lg text-slate-500 hover:text-slate-800 transition">
+              <span data-i18n="portal_role_staff">Doctor / Admin Staff</span>
+            </button>
+          </div>
+
+          <form id="portal-login-form" class="space-y-4 text-left">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="portal_lbl_id">Email, Phone, or MR Number *</label>
+              <input 
+                type="text" 
+                id="portal-identifier"
+                required 
+                data-i18n-placeholder="portal_ph_id" placeholder="e.g. patient.tariq@example.com or HC-MR-1001"
+                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
+              />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="portal_lbl_pwd">Password *</label>
+              <div class="relative">
+                <input 
+                  type="password" 
+                  id="portal-password"
+                  required 
+                  data-i18n-placeholder="portal_ph_pwd" placeholder="Enter your portal password"
+                  class="w-full pl-3.5 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
+                />
+                <button type="button" onclick="togglePasswordVisibility('portal-password', this)" class="absolute right-3 top-2.5 text-slate-400 hover:text-teal-700" title="Show/Hide Password">
+                  <i data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <button 
+              type="submit" 
+              class="w-full py-3.5 bg-gradient-to-r from-teal-600 to-teal-800 hover:from-teal-700 hover:to-teal-900 text-white font-bold text-xs rounded-xl shadow-lg shadow-teal-700/20 transition flex items-center justify-center gap-2"
+            >
+              <i data-lucide="log-in" class="w-4 h-4"></i>
+              <span data-i18n="portal_btn_signin">Sign In to Health Portal</span>
+            </button>
+          </form>
+
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+            <button type="button" onclick="switchPortalMode('register')" class="text-teal-700 font-bold hover:underline">
+              <span data-i18n="portal_to_reg">New patient? Create Free Account →</span>
+            </button>
+            <a href="/auth/login" class="text-slate-500 font-semibold hover:text-slate-800" data-i18n="portal_full_login">Open Full Login Page</a>
+          </div>
+        </div>
+
+        <!-- VIEW 2: CREATE PATIENT ACCOUNT -->
+        <div id="portal-register-view" class="hidden">
+          <form id="portal-register-form" class="space-y-3.5 text-left">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="reg_lbl_name">Full Name *</label>
+                <input type="text" id="reg-full-name" required minlength="3" data-i18n-placeholder="reg_ph_name" placeholder="e.g. Muhammad Aslam" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="reg_lbl_phone">Mobile Phone *</label>
+                <input type="tel" id="reg-phone" required data-i18n-placeholder="modal_phone_ph" placeholder="e.g. 0300-1234567" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="contact_lbl_email">Email Address *</label>
+              <input type="email" id="reg-email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white" />
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5">
+              <div>
+                <label class="block text-[11px] font-bold text-slate-700 mb-1" data-i18n="reg_lbl_gender">Gender</label>
+                <select id="reg-gender" class="w-full px-2.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-slate-700 mb-1" data-i18n="reg_lbl_dob">Birth Date</label>
+                <input type="date" id="reg-dob" class="w-full px-2.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-slate-700 mb-1" data-i18n="reg_lbl_blood">Blood Group</label>
+                <select id="reg-blood" class="w-full px-2.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500">
+                  <option value="">Select</option>
+                  <option value="A+">A+</option><option value="A-">A-</option>
+                  <option value="B+">B+</option><option value="B-">B-</option>
+                  <option value="AB+">AB+</option><option value="AB-">AB-</option>
+                  <option value="O+">O+</option><option value="O-">O-</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="reg_lbl_addr">Address (Kot Sultan / Layyah)</label>
+              <input type="text" id="reg-address" data-i18n-placeholder="reg_ph_addr" placeholder="e.g. Main Bazar, Kot Sultan, Layyah" class="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white" />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="reg_lbl_pwd">Password * (min 6)</label>
+                <input type="password" id="reg-password" required minlength="6" placeholder="••••••" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="reg_lbl_cfmpwd">Confirm Password *</label>
+                <input type="password" id="reg-confirm-password" required minlength="6" placeholder="••••••" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white" />
+              </div>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-bold text-xs rounded-xl shadow-lg shadow-emerald-700/20 transition flex items-center justify-center gap-2">
+              <i data-lucide="user-plus" class="w-4 h-4"></i>
+              <span data-i18n="reg_btn_create">Create Account &amp; Get MR Number</span>
+            </button>
+          </form>
+
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+            <button type="button" onclick="switchPortalMode('login')" class="text-teal-700 font-bold hover:underline">
+              <span data-i18n="reg_to_login">← Already have an account? Sign In</span>
+            </button>
+            <a href="/auth/register" class="text-slate-500 font-semibold hover:text-slate-800" data-i18n="reg_full_page">Full Page</a>
+          </div>
+        </div>
+
+        <p class="text-[11px] text-slate-400 text-center mt-4">
+          <span data-i18n="portal_er_prompt">Need emergency ambulance?</span> <button type="button" class="open-emergency-btn text-red-500 font-bold hover:underline" data-i18n="portal_er_btn">Click here for immediate 24/7 ER</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== EMERGENCY HOTLINE MODAL ==================== -->
+  <div id="emergency-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 sm:p-8 border-2 border-red-500 relative">
+      <button id="close-emergency-modal" class="absolute top-5 right-5 text-slate-400 hover:text-slate-700">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="text-center mb-6">
+        <div class="w-16 h-16 rounded-full bg-red-100 text-red-600 flex items-center justify-center mx-auto mb-3 ring-8 ring-red-50 animate-pulse">
+          <i data-lucide="phone-call" class="w-8 h-8"></i>
+        </div>
+        <span class="px-3 py-1 bg-red-50 text-red-700 text-xs font-extrabold uppercase rounded-full" data-i18n="em_badge">24/7 Kot Sultan Emergency Dispatch</span>
+        <h3 class="text-2xl font-black text-slate-900 mt-2" data-i18n="em_title">Immediate Critical Care</h3>
+        <p class="text-xs text-slate-500" data-i18n="em_sub">Live medical officers & ambulances ready in Kot Sultan.</p>
+      </div>
+
+      <div class="space-y-3">
+        <a 
+          href="tel:1122" 
+          class="block p-4 bg-red-600 hover:bg-red-700 text-white rounded-2xl text-center shadow-lg transition"
+        >
+          <p class="text-xs uppercase font-extrabold tracking-wider opacity-90" data-i18n="em_1122_lbl">Rescue 1122 Ambulance</p>
+          <p class="text-xl font-black" data-i18n="em_1122_btn">Dial 1122 Immediately</p>
+        </a>
+
+        <a 
+          href="tel:0606820122" 
+          class="block p-4 bg-slate-900 hover:bg-slate-800 text-white rounded-2xl text-center shadow transition"
+        >
+          <p class="text-xs uppercase font-extrabold tracking-wider text-teal-400" data-i18n="em_hosp_lbl">Health and Care Hospital Emergency</p>
+          <p class="text-xl font-bold">(0606) 820122</p>
+          <p class="text-[11px] text-slate-400 mt-0.5">Cell / WhatsApp: 0300-1234567</p>
+        </a>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-slate-100 text-center">
+        <p class="text-xs font-semibold text-slate-800" data-i18n="em_gate_title">Hospital Emergency Gate:</p>
+        <p class="text-xs text-slate-500" data-i18n="em_gate_addr">Gate 1, Emergency Bay, Main Indus Highway, Kot Sultan, District Layyah</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== BACK TO TOP BUTTON ==================== -->
+  <button 
+    id="back-to-top-btn" 
+    class="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-slate-900 text-white shadow-xl hover:bg-teal-700 transition-all duration-300 opacity-0 pointer-events-none translate-y-4 focus:outline-none"
+    title="Back to Top"
+  >
+    <i data-lucide="chevron-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- Local Offline Bilingual Translations & Language Switcher -->
+  <script src="js/translations.js?v=20261215"></script>
+
+  <!-- Local Main JavaScript App (100% Offline) -->
+  <script src="js/app.js?v=20261215"></script>
+</body>
+</html>
